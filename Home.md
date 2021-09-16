@@ -1,3 +1,42 @@
-pkg_incentive_20.get_contact_details_pr
 
-^([0-9a-zA-Z]([_-|-]{0,2}|\.{0,1}))+@(([0-9a-zA-Z][-\w]*[0-9a-zA-Z]*\.)+[a-zA-Z0-9]{2,17})$
+Sales Executive Level-3 --> 24960 - Adriana Mathaus
+
+ 
+
+Sales Manager Level-2 --> 46841 - Bijoy Padmanabhan
+
+ 
+
+Sales Products & Development -> 63802 - Ala
+
+ 
+
+Country Manager --> 33682 - Hendry Moses      And Country Manager -> 50728 - Lisa
+
+ 
+
+Country Admin --> T14211 (Bernard Joseph)
+
+ 
+
+Regional SVP --> 24538 - Gunter Saurwein
+
+ 
+
+Head of Pricing --> 91365 - Karthik Viswanathan
+
+ 
+
+Manager Corporate Channel Development --> 58481 - Daniel Jung
+
+ 
+
+Tariff --> 35741 - Binoy Mathew
+
+ 
+
+HO Channel Owner --> 37601
+
+ 
+
+GLS Mice User -> Winnoo Walson - 29675
