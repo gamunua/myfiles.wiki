@@ -1,4 +1,17 @@
 
+P - Total Qrewards Earned
+Q - Total Qrewards Redeemed
+R - Total Qrewards Balance
+S - Qrewards to Expiry
+T - Expiry Date
+
+U - Company Principal Name
+V - Company Principal Email
+W - Program Admin Name
+X - Program Admin Email
+Y - Total Eligible Qrevenue
+Z - Total Non-Eligible Qrevenue
+AA - Total Qrevenue
 Sales Executive Level-3 --> 24960 - Adriana Mathaus
 
  
