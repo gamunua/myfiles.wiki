@@ -1,6 +1,9 @@
- UPDATE BB_AMENDMENT_REQUEST SET  DESCRIPTION =REPLACE(DESCRIPTION, '6000', '3000')  WHERE amendment_id IN 
- (SELECT bb_promo_amd_id FROM BB_PROMO  WHERE promo_code='BBEF0885');
  
+ --  Update Description
+ UPDATE BB_AMENDMENT_REQUEST SET  DESCRIPTION =REPLACE(DESCRIPTION, '6000', '3000')  WHERE amendment_id IN 
+ (SELECT bb_promo_amd_id FROM BB_PROMO  WHERE promo_code='BBEN0681');
+ 
+ -- Update Value
  UPDATE  BB_PROMO SET qrewards_value = '3000' WHERE promo_code='BBEN0681';
  
  
