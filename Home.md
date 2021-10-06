@@ -1,4 +1,4 @@
- 
+ INPROGRESS
  --  Update Description
  UPDATE BB_AMENDMENT_REQUEST SET  DESCRIPTION =REPLACE(DESCRIPTION, '6000', '3000')  WHERE amendment_id IN 
  (SELECT bb_promo_amd_id FROM BB_PROMO  WHERE promo_code='BBEN0681');
