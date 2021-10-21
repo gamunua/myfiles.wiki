@@ -1,4 +1,12 @@
 
+95755 : Beyond Business - Option to export Incentive report in Galaxy 2.0
+
+110841 System not sending the user name and password details to customer after Qmice lead qualified.
+74184 Beyond Business_Recurring Issue 
+
+
+
+
 a6336808-cc69-4dcc-ae6a-3952d176521a
 
 
