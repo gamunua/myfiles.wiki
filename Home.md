@@ -1,3 +1,7 @@
+https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3D96dbb6d0-e262-44b5-a623-e7450740ccdb&data=04%7C01%7C%7C389961f465c54d5e24e708d996aa2d11%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637706479919082381%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=MAZEVofp9zB8sMPl8IWAZuxF3RoYnPDYMl08xpW5waU%3D&reserved=0
+
+
+
 
 95755 : Beyond Business - Option to export Incentive report in Galaxy 2.0
 
