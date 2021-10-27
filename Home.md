@@ -1,4 +1,7 @@
- rahiman@salaminternational.com
+ 
+/^(?:[a-z0-9A-Z$&'+/_-]+(?:\.[a-z0-9A-Z$&'+/_-]+)*@(?:[a-z0-9A-Z](?:[a-z0-9A-Z-]*[a-z0-9A-Z])?\.)+[a-z0-9A-Z](?:[a-z0-9A-Z-]*[a-z0-9A-Z])?)$/;
+
+rahiman@salaminternational.com
 
 a.rahiman@salaminternational.com
 
