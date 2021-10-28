@@ -1,5 +1,9 @@
  rahiman@salaminternational.com
 
+AH20253808@wipro.com
+
+0b51df62
+Removal of service FetchAmendmentTypes
 
 \\A(?:[a-z0-9A-Z$&'+/_-]+(?:\\.[a-z0-9A-Z$&'+/_-]+)*@(?:[a-z0-9A-Z](?:[a-z0-9A-Z-]*[a-z0-9A-Z])?\\.)+[a-z0-9A-Z](?:[a-z0-9A-Z-]*[a-z0-9A-Z])?)\\Z
 
