@@ -1,4 +1,7 @@
- LogVerifyEmailToQueue
+ Input ActivateCorporateonForNCP verification code
+
+
+LogVerifyEmailToQueue
  SELECT cond.contact_type, CCM.CONTACT_COMMUNICATION_ID, CCM.COMMUNICATION_VALUE  FROM CONTACT_DETAILS cond  ,contact_communication CCM , Offer_Deal_Codes odc ,account_subscriptions  ACS
                                 
                                WHERE cond.contact_detail_id = CCM.CONTACT_DETAIL_ID AND ACS.ACCOUNT_SUBSCRIPTION_ID  = odc.account_subscription_id  
