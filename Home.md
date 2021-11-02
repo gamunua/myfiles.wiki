@@ -1,4 +1,19 @@
- INQ001A
+ 
+ SELECT cond.contact_type, CCM.CONTACT_COMMUNICATION_ID, CCM.COMMUNICATION_VALUE  FROM CONTACT_DETAILS cond  ,contact_communication CCM , Offer_Deal_Codes odc ,account_subscriptions  ACS
+                                
+                               WHERE cond.contact_detail_id = CCM.CONTACT_DETAIL_ID AND ACS.ACCOUNT_SUBSCRIPTION_ID  = odc.account_subscription_id  
+                               AND ODC.DEAL_CODE   = 'INCFV' AND cond.customer_profile_id   =ACS.CUSTOMER_PROFILE_ID
+                               AND CCM.COMMUNICATION_TYPE  ='EMAIL';
+                               
+                               
+  UPDATE contact_communication  SET COMMUNICATION_VALUE ='bbberry_accelerate@aol.com'   WHERE CONTACT_COMMUNICATION_ID =29277;
+                               
+                               
+
+
+
+
+INQ001A
 
 bbberry_accelerate@aol.com
 
