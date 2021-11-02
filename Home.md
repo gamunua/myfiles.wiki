@@ -1,4 +1,7 @@
- https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3D3ea32b00-30b4-4fc7-bb23-ad9ad4625c8a&data=04%7C01%7C%7Cf7be10b0d0484e6ad7e208d99dd394e6%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637714354384425785%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=pb0HjeztruKTUi2QhR0sa9mZ1aGoGL%2BaCH7W0yLu0ys%3D&reserved=0
+ INQ001A
+
+
+https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3D3ea32b00-30b4-4fc7-bb23-ad9ad4625c8a&data=04%7C01%7C%7Cf7be10b0d0484e6ad7e208d99dd394e6%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637714354384425785%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=pb0HjeztruKTUi2QhR0sa9mZ1aGoGL%2BaCH7W0yLu0ys%3D&reserved=0
 
 CORPORATE_USER_LINK (CORPORATE_USER_LINK_ID  NUMBER NOT NULL,
 
