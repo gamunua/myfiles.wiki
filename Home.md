@@ -1,6 +1,8 @@
  Input ActivateCorporateonForNCP verification code
 E_MENRL_PSD_20
 
+PPFGenErrorCodesDictionary.Add("E_MENRL_PSD_20", "Email ID conflicts with another profile in the system, please provide a unique email ID");v
+
 LogVerifyEmailToQueue
  SELECT cond.contact_type, CCM.CONTACT_COMMUNICATION_ID, CCM.COMMUNICATION_VALUE  FROM CONTACT_DETAILS cond  ,contact_communication CCM , Offer_Deal_Codes odc ,account_subscriptions  ACS
                                 
