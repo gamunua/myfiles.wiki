@@ -1,4 +1,7 @@
-  CORPORATE_USER_LINK (CORPORATE_USER_LINK_ID  NUMBER NOT NULL,
+  https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/QLAS/_git/QLAS_API/commit/33dc0ba8dd61e1b14ba4313f2ae7aec161f2b8ec
+
+
+CORPORATE_USER_LINK (CORPORATE_USER_LINK_ID  NUMBER NOT NULL,
 
                                     CORPORATE_PROFILE_ID  NUMBER NOT NULL, 
 
