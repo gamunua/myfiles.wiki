@@ -1,4 +1,8 @@
- Input ActivateCorporateonForNCP verification code
+ TETS@TESTCOMMERCIAL1.COM
+
+
+
+Input ActivateCorporateonForNCP verification code
 E_MENRL_PSD_20
 
 PPFGenErrorCodesDictionary.Add("E_MENRL_PSD_20", "Email ID conflicts with another profile in the system, please provide a unique email ID");v
