@@ -1,3 +1,8 @@
+CP from Acc
+
+https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3D2fcc7d50-4413-4700-9742-5668240bff38&data=04%7C01%7C%7Ceee91f9f584040beae8a08d9a51bfc52%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637722361907604754%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=XCuy0%2Bt%2B%2BjwxKtFnZF0X0H5ZWB%2B9V0WtLCno8LTyCxM%3D&reserved=0
+
+
 https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3Ddc229089-4927-41c0-be5b-426fcbcd11f8&data=04%7C01%7C%7C73fca171b27644d7f8f608d9a51a654e%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637722355062280571%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=hoEAA3Y3DWBQvbspfCBKElp57jjYLm%2B%2BdUT39iHL9Tc%3D&reserved=0
 
 
