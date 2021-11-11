@@ -1,5 +1,6 @@
 CORPORATE_USER_LINK_SEQ
 
+https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3D390a3346-d737-4c7d-8a22-2cf7249c7b0e&data=04%7C01%7C%7Cd257efd7dcc7428024d608d9a4f40f09%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637722190423498165%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=9lNk24%2BD566v6dXzMF%2Bvd3WgtuEHFMh62khsuxrEdUg%3D&reserved=0
 
 
 https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3Db3325457-2cf9-4e1e-b41c-aa8499104b8b&data=04%7C01%7C%7Cf82e4af129954783089008d9a4ede385%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637722163920562541%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=0WlWxJEujRgT2bWFr1cMP24A7OqSXKlrJ25tzVkbaiE%3D&reserved=0
