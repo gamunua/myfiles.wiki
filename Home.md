@@ -1,5 +1,36 @@
 
 
+  --- Audit Table
+  -- Sequence -- Create sequence 
+create sequence INC_AGENT_PORTAL_ACCESS_AUD_SEQ
+minvalue 1
+maxvalue 9999999999999999999999999999
+start with 208972
+increment by 1
+cache 20;
+
+  
+  
+  -- Create table
+create table INC_AGENT_PORTAL_ACCESS_AUD
+(
+  AGENT_PORTAL_ACCESS_AUD_ID   NUMBER not null,
+  AGENT_PORTAL_ACCESS_ID NUMBER(15) not null,
+  TICKETING_AGENT_ID        NUMBER(15) not null,
+  CREATED_BY         VARCHAR2(15) not null,
+  CREATED_DATE       TIMESTAMP(0) not null,
+  LAST_MODIFIED_BY   VARCHAR2(15),
+  LAST_MODIFIED_DATE TIMESTAMP(0), 
+  CONTACT_DETAIL_ID  NUMBER(15) not null,
+  SYNC_STATUS        VARCHAR2(30),
+  ACTIVE             VARCHAR2(1),
+  TRANSACTION_MODE         VARCHAR2(1) not null,
+  AUD_CREATED_BY           VARCHAR2(20),
+  AUD_CREATED_DATE         TIMESTAMP(6)
+  
+);
+
+
 -- Sequence -- Create sequence 
 create sequence INC_AGENT_PORTAL_ACCESS_SEQ
 minvalue 1
