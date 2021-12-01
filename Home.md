@@ -1,4 +1,34 @@
 
+
+-- Sequence -- Create sequence 
+create sequence INC_AGENT_PORTAL_ACCESS_SEQ
+minvalue 1
+maxvalue 9999999999999999999999999999
+start with 208972
+increment by 1
+cache 20;
+
+-- Create table
+create table INC_AGENT_PORTAL_ACCESS
+(
+  AGENT_PORTAL_ACCESS_ID NUMBER(15) not null,
+  TICKETING_AGENT_ID        NUMBER(15) not null,
+  CREATED_BY         VARCHAR2(15) not null,
+  CREATED_DATE       TIMESTAMP(0) not null,
+  LAST_MODIFIED_BY   VARCHAR2(15),
+  LAST_MODIFIED_DATE TIMESTAMP(0), 
+  CONTACT_DETAIL_ID  NUMBER(15) not null,
+  SYNC_STATUS        VARCHAR2(30),
+  ACTIVE             VARCHAR2(1)
+);
+
+
+
+
+
+
+
+
 https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3D163be43a-660f-4c40-a45d-25572e248145&data=04%7C01%7C%7C4b51d50f162047911ece08d9a8c87244%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637726401137656161%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000&sdata=HYbPOmzYpLIDdULiLhryDivL5tksGnr2onpkx1iD1Hg%3D&reserved=0
 
 
