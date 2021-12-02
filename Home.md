@@ -1,4 +1,4 @@
-
+select * from Contact_Details cd where cd.contact_type ='PA' order by 1 des
 
   --- Audit Table
   -- Sequence -- Create sequence 
