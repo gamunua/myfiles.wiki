@@ -1,3 +1,17 @@
+{"ProgramCode":"QRBB","CompanyCode":"WELCOM00912","CompanyName":"Welcome Email Dec02","CustomerReference":"WELCOM00912","CustomerStatus":null,"DealCode":"INQ002C","channel":"WEB","CompanyEmailId":null,"MemberCardName":null,"ProfileReferencekey":"030c9112-f9bf-4c5e-9cc4-33716966c7ee","ContactType":"SMEADMIN","AddressValid":"Y","AddressForCommunication":"Y","AddressType":"OFC","Address1":"Tower1","Address2":"Tower2","Address3":"Tower3","City":"MAA","State":null,"Country":"IN","POBox":null,"PostalOrZipcode":"45454545","Phone1":null,"Phone2":null,"FAX":null,"FAXCountryCode":null,"EnrollmentDate":"2021-12-02T15:03:05.0160124+03:00","EffectiveFrom":"0001-01-01T00:00:00","EffectiveTo":"0001-01-01T00:00:00","PassortNumber":null,"PassportExpiry":"0001-01-01T00:00:00","PassportIssueCountry":null,"PromoCode":null,"TierCode":null,"OLDFFPNumber":null,"CommunicationDetails":[{"ActionMode":null,"PhoneType":"CEL","CallingCode":"91","CountryCode":"IN","PhoneNumber":"6565656566","IsPhoneNumberChanged":false,"Preferred":"Y","Valid":"Y"}],"TravelCoOrdinators":[{"ActionMode":"I","Title":"MR","FirstName":"Berry","MiddleName":null,"LastName":"Joe","DOB":null,"Gender":null,"Nationality":null,"IDCardNumber":null,"PassportNumber":null,"EmailId":"bbsme001@berryjoe.com","IsEmailIdChanged":false,"TravelCoOrdinatorType":"SMEADMIN","joiningDate":"0001-01-01T00:00:00","PhoneNumber1":null,"PhoneNumber2":null,"MobileCountryCode":"IN","MobileCallingCode":"91","MobileNumber":"878787878874","JobTitle":null,"Department":null,"TVCReferenceKey":"a30fb48a-9a9a-497b-b98b-9bbe8c7e3ab4","InactivatedBy":null,"InactivateDate":"0001-01-01T00:00:00","ReasonForInactivation":null}]} 
+
+
+
+
+
+
+
+
+
+
+
+
+
 select * from Contact_Details cd where cd.contact_type ='PA' order by 1 des
 
   --- Audit Table
