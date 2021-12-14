@@ -1,3 +1,29 @@
+2021-12-14 11:49:40.2710 [388] INFO TrxId:212fdbd7-4a87-4145-a440-4beff67da292~Proxy Helper returned a proxy with url http://galaxystage.qatarairways.com.qa/Galaxy/Services/ScheduleAnalysis/ScheduleAnalysisSvc.svc for type QR.GALAXY.ServicesRef.ScheduleAnalysisSvc.IScheduleAnalysisSvc 
+2021-12-14 11:49:40.3430 [388] ERROR 
+Exception:  System.ServiceModel.FaultException`1[System.ServiceModel.ExceptionDetail]: Value cannot be null.
+Parameter name: inputUri (Fault Detail is equal to An ExceptionDetail, likely created by IncludeExceptionDetailInFaults=true, whose value is:
+System.ArgumentNullException: Value cannot be null.
+Parameter name: inputUri
+
+Server stack trace: 
+   at QR.Framework.Validation.MethodArguments.Validate(IMethodInvocation input, Boolean& HasErrors)
+   at QR.Framework.Interceptor.ValidationInterceptor.Invoke(IMethodInvocation input, GetNextHandlerDelegate getNext)
+
+Exception rethrown at [0]: 
+   at System.Runtime.Remoting.Proxies.RealProxy.HandleReturnMessage(IMessage reqMsg, IMessage retMsg)
+   at System.Runtime.Remoting.Proxies.RealProxy.PrivateInvoke(MessageData& msgData, Int32 type)
+   at QR.GALAXY.ScheduleAnalysis.ServiceContracts.IScheduleAnalysisSvc.GetGeographyDetails(Nullable`1 includeOnline)
+   at SyncInvokeGetGeographyDetails(Object , Object[] , Object[] )
+   at System.ServiceModel.Dispatcher.SyncMethodInvoker.Invoke(Object instance, Object[] inputs, Object[]& outputs)
+   at System.ServiceModel.Dispatcher.DispatchOperationRuntime.InvokeBegin(Me...).
+2021-12-14 11:49:40.3586 [388] INFO Exiting Context OWIN~TrxId:212fdbd7-4a87-4145-a440-4beff67da292 
+2021-12-14 11:49:40.3586 [388] INFO Exiting Security OWIN~TrxId:212fdbd7-4a87-4145-a440-4beff67da292 
+
+
+
+
+
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%264cc4bf46-8c87-4f48-8860-35a64c74f5f6
 
 
