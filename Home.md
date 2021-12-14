@@ -1,3 +1,6 @@
+https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3Dcf18e4a9-c66f-4031-a045-11680f7e7f12&data=04%7C01%7C%7Cc09d8a1ee1094306bb5408d9bee7acab%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637750724516437290%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000&sdata=u%2FKouf2wpknZE2kyOwwdEHpbUg1evJs2fEdEGKiFta0%3D&reserved=0
+
+
 2021-12-14 11:49:40.2710 [388] INFO TrxId:212fdbd7-4a87-4145-a440-4beff67da292~Proxy Helper returned a proxy with url http://galaxystage.qatarairways.com.qa/Galaxy/Services/ScheduleAnalysis/ScheduleAnalysisSvc.svc for type QR.GALAXY.ServicesRef.ScheduleAnalysisSvc.IScheduleAnalysisSvc 
 2021-12-14 11:49:40.3430 [388] ERROR 
 Exception:  System.ServiceModel.FaultException`1[System.ServiceModel.ExceptionDetail]: Value cannot be null.
