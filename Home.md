@@ -1,3 +1,6 @@
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%264cc4bf46-8c87-4f48-8860-35a64c74f5f6
+
+
 https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3DTA%26TA4cc4bf46-8c87-4f48-8860-35a64c74f5f6&data=04%7C01%7C%7C0c810855d1ed4d51bb9908d9be077cce%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637749761647959986%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000&sdata=BmVqq3bVtFfANXHldFQfIpOp3Hz8yLAZxRhl4oAXZhc%3D&reserved=0
 
 
