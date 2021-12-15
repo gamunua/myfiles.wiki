@@ -1,4 +1,7 @@
- E_MENRL_AD_5
+ 
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%265643dbd8-3f47-4150-9955-486c9afe92b7
+
+E_MENRL_AD_5
 
 E_MENRL_PSD_20
 
