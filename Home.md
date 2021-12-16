@@ -1,4 +1,6 @@
- https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26d16af996-0e8e-4a2f-8295-d9ada83c3faf
+ https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/reset-password.html?activityCode=SME&token=TJYY5214887382K79478T43338KD199OX99&platform=QLAS
+
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26d16af996-0e8e-4a2f-8295-d9ada83c3faf
 
 
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%265d24ffad-5be1-40ed-a913-73808a208c8e
