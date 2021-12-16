@@ -1,4 +1,7 @@
- https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%265d24ffad-5be1-40ed-a913-73808a208c8e
+ https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26d16af996-0e8e-4a2f-8295-d9ada83c3faf
+
+
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%265d24ffad-5be1-40ed-a913-73808a208c8e
 
 
 gamunuta@gmail.com
