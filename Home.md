@@ -1,4 +1,6 @@
- pkg_incentive_comp_pkg.Retro_data_copy_pr
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=cb4d9920-87e6-4bf8-a87c-0c2763c9d881
+
+pkg_incentive_comp_pkg.Retro_data_copy_pr
 
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/reset-password.html?activityCode=SME&token=TJYY5214887382K79478T43338KD199OX99&platform=QLAS
 
