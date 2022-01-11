@@ -1,4 +1,7 @@
- http://dohqdglx03/Galaxy/ApiServices/SME/swagger/ui/index#!/SME/SME_FetchMemberDetails
+ http://dohqdglx03/Galaxy/ApiServices/SME/swagger/ui/index#!/SME/SME_FetchIATADetails
+
+
+http://dohqdglx03/Galaxy/ApiServices/SME/swagger/ui/index#!/SME/SME_FetchMemberDetails
 
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%262c73ec72-759f-46ff-aa96-56907fb0835a
 
