@@ -1,4 +1,7 @@
- travelagenttest2@gmail.com
+ https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%262c73ec72-759f-46ff-aa96-56907fb0835a
+
+https://apc01.safelinks.protection.outlook.com/?url=http%3A%2F%2Faemuat.qatarairways.com.qa%2Fcontent%2Fglobal%2Fen%2Fcorporate-travel%2Fjoin-now-verification.html%3Fvid%3DTA%25262c73ec72-759f-46ff-aa96-56907fb0835a&data=04%7C01%7C%7Ccd2cde5d807542e2832108d9d4d74307%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637774843283888098%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000&sdata=oyQrec1QHljvksHNs9kgLx8pf5o%2BaYeYBNAi%2BGucYyo%3D&reserved=0
+travelagenttest2@gmail.com
 
 (SELECT * FROM  ( SELECT MSD.DESCRIPTION FROM INC_HDR IH ,Svc_Trx_Task_Plan TP , MST_CODE_DTL MSD
 
