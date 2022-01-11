@@ -1,4 +1,6 @@
- (SELECT * FROM  ( SELECT MSD.DESCRIPTION FROM INC_HDR IH ,Svc_Trx_Task_Plan TP , MST_CODE_DTL MSD
+ travelagenttest2@gmail.com
+
+(SELECT * FROM  ( SELECT MSD.DESCRIPTION FROM INC_HDR IH ,Svc_Trx_Task_Plan TP , MST_CODE_DTL MSD
 
 WHERE IH.Activity_Id  = TP.TRX_DTL_ID AND  IH.STATUS ='TERMINATED' AND IH.INC_HDR_ID = hdr.inc_hdr_id AND MSD.CODE = TP.Remarks   ) WHERE rownum =1)   AS TerminateReason
 
