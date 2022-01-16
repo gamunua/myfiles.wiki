@@ -1,8 +1,8 @@
- berry_accelerate@outlook.com
+ berry_accelerate@outlook.com  USC2F
 
-berry_advance@outlook.com   
+berry_advance@outlook.com   USC2G
 
-berry_achieve@outlook.com
+berry_achieve@outlook.com  USC2H
 
 
 http://dohqdglx03/Galaxy/ApiServices/SME/swagger/ui/index#!/SME/SME_FetchIATADetails
