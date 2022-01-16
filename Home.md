@@ -1,4 +1,11 @@
- http://dohqdglx03/Galaxy/ApiServices/SME/swagger/ui/index#!/SME/SME_FetchIATADetails
+ berry_accelerate@outlook.com
+
+berry_advance@outlook.com   
+
+berry_achieve@outlook.com
+
+
+http://dohqdglx03/Galaxy/ApiServices/SME/swagger/ui/index#!/SME/SME_FetchIATADetails
 
 
 http://dohqdglx03/Galaxy/ApiServices/SME/swagger/ui/index#!/SME/SME_FetchMemberDetails
