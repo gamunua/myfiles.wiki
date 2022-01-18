@@ -1,6 +1,10 @@
 ARVY0718@GMAIL.COM
 Deal code: QAC2E
 
+022-01-04 14:30:54.3722 [155] TRACE User  ID : 11596530 
+2022-01-04 14:30:54.3722 [155] INFO Inside Persistence 
+2022-01-04 14:30:54.3872 [155] TRACE CorporateUserLinkId : 1186 
+
 
 http://dohqdglx05/Galaxy/ApiServices/SME/swagger/ui/index#/
 
