@@ -1,5 +1,6 @@
 http://dohqdglx05/Galaxy/ApiServices/SME/swagger/ui/index#/
 
+http://dohqdglx03/Galaxy/ApiServices/SME/swagger/ui/index#!
 
 ccd40411-8361-4190-8aae-8ebf5d860ecc
 
