@@ -1,18 +1,18 @@
 curl -X GET --header 'Accept: application/json' 'http://dohqdglx03/Galaxy/ApiServices/IncentiveManagement/qapi/IncentiveManagement/GetTravelAgents?incHdrId=43833&addendumId=0'
-
+ 
 {
-    "ticketingAgentId": "11188",
-    "iataNumber": "0781528",
-    "iataName": "PUTNAM TRAVEL",
-    "firstName": "TAAgent",
-    "lastName": "Test",
+    "ticketingAgentId": "9449",
+    "iataNumber": "1430009",
+    "iataName": "AYUSHI AIR TRAVELS",
+    "firstName": "Gamunu",
+    "lastName": "Amunugama",
     "location": null,
-    "email": "travelagenttest2@gmail.com",
+    "email": "berweltest01@berryjoe.com",
     "displayStatus": "Verified",
     "status": "Verified",
     "activeFlag": "Yes",
     "contactDetailId": null,
-    "verifiedDate": "1/11/2022 10:53:10 AM"
+    "verifiedDate": "12/5/2021 1:46:57 PM"
   }
 
 6f990a0d-0855-4738-8fc1-73df00bdcfb9
