@@ -1,4 +1,19 @@
-curl -X GET --header 'Accept: application/json' 'http://dohqdglx03/Galaxy/ApiServices/IncentiveManagement/qapi/IncentiveManagement/GetTravelAgents?incHdrId=43837&addendumId=0'
+curl -X GET --header 'Accept: application/json' 'http://dohqdglx03/Galaxy/ApiServices/IncentiveManagement/qapi/IncentiveManagement/GetTravelAgents?incHdrId=43833&addendumId=0'
+
+{
+    "ticketingAgentId": "11188",
+    "iataNumber": "0781528",
+    "iataName": "PUTNAM TRAVEL",
+    "firstName": "TAAgent",
+    "lastName": "Test",
+    "location": null,
+    "email": "travelagenttest2@gmail.com",
+    "displayStatus": "Verified",
+    "status": "Verified",
+    "activeFlag": "Yes",
+    "contactDetailId": null,
+    "verifiedDate": "1/11/2022 10:53:10 AM"
+  }
 
 6f990a0d-0855-4738-8fc1-73df00bdcfb9
 
