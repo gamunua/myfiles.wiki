@@ -1,3 +1,8 @@
+User Name : ascenttest01@outlook.com
+
+Password : Qatar@123
+
+
 curl -X GET --header 'Accept: application/json' 'http://dohqdglx03/Galaxy/ApiServices/IncentiveManagement/qapi/IncentiveManagement/GetTravelAgents?incHdrId=43833&addendumId=0'
  
 {
