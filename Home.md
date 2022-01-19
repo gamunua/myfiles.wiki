@@ -1,3 +1,5 @@
+curl -X GET --header 'Accept: application/json' 'http://dohqdglx03/Galaxy/ApiServices/IncentiveManagement/qapi/IncentiveManagement/GetTravelAgents?incHdrId=43837&addendumId=0'
+
 6f990a0d-0855-4738-8fc1-73df00bdcfb9
 
 etchCompanyDetailsandTA
