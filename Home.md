@@ -1,3 +1,6 @@
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_apps/hub/ms-devlabs.team-retrospectives.home
+
+
 arvy0718@gmail.com
 
 Email ID conflicts with another profile in the system, please provide a unique email ID
