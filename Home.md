@@ -1,3 +1,5 @@
+berry_accelerate@outlook.com
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_apps/hub/ms-devlabs.team-retrospectives.home
 
 
