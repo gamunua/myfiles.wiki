@@ -1,3 +1,7 @@
+curl -X POST --header 'Accept: application/json' 'http://dohqdglx03/Galaxy/ApiServices/SME/qapi/SME/RetriggerTAEmail?ticketingAgentId=12071&contactDetailsId=38990'
+
+
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26d8edf99d-c814-4b23-b7ad-897a7ad5b5f0
 
 berry_achieve@outlook.com
