@@ -1,3 +1,5 @@
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%267297119e-6f7a-4930-9d69-67749a00c976
+
 
 SYNC_INPROG
 EMAIL_VERIFY
