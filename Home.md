@@ -1,3 +1,5 @@
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26f005cc9e-3c7b-4fe5-aaaf-4711b5e5579e
+
 curl -X POST --header 'Accept: application/json' 'http://dohqdglx03/Galaxy/ApiServices/SME/qapi/SME/RetriggerTAEmail?ticketingAgentId=12071&contactDetailsId=38990'
 
 
