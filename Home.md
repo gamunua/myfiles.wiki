@@ -1,4 +1,6 @@
-       
+       /Galaxy/ApiServices/SME/qapi/SME/LogVerifyEmailToQueue?VerificationCode=TA%26d6f5ca67-d57d-4fea-aa50-35bef7c90da3
+
+        POST /qapi/SME/SaveTravelAgentDetail
                                
 SME_REG10075   Company Principal or Program Admin cant be a Travel Agent for the given Email 
 SME_REG10076   Email is associated with a different IATA Number
