@@ -1,5 +1,7 @@
     QR.GALAXY.ServicesRef.ExternalServiceInterfaceSvc.dll
 
+QR.GALAXY.ServicesRef.MemberMgmtAPI.dll
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26a9d93b10-7b61-4905-8cd3-1dc93fef4b6a
 
 
