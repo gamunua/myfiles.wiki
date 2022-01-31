@@ -1,4 +1,7 @@
-       /Galaxy/ApiServices/SME/qapi/SME/LogVerifyEmailToQueue?VerificationCode=TA%26d6f5ca67-d57d-4fea-aa50-35bef7c90da3
+      https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26cd8221b7-ac36-45e1-b838-613393e6f2f4
+
+
+ /Galaxy/ApiServices/SME/qapi/SME/LogVerifyEmailToQueue?VerificationCode=TA%26d6f5ca67-d57d-4fea-aa50-35bef7c90da3
 
         POST /qapi/SME/SaveTravelAgentDetail
                                
