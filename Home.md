@@ -1,11 +1,14 @@
-    https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26c7b0b16c-01f7-4a04-a973-25cc93b84ec8 
-
-
-
-https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26c7b0b16c-01f7-4a04-a973-25cc93b84ec8
-
-
- https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26cd8221b7-ac36-45e1-b838-613393e6f2f4
+    
+ 022-01-31 10:14:25.0783 [155] INFO Started Processing Request~TrxId:0383cef9-906b-45a2-a3b8-91b34b5d26f4~/QLAS/ApiServices/MemberMgmt/qapi/MemberMgmt/AddTravelCoOrdinator?channel=WEB&profileRefernceKey=f593aa92-32e2-4601-b3eb-01d6a05dbea2 
+2022-01-31 10:14:25.0939 [155] INFO Entering Security OWIN  
+2022-01-31 10:14:25.1252 [155] WARN Session timedout~TrxId:0383cef9-906b-45a2-a3b8-91b34b5d26f4 System.IdentityModel.SignatureVerificationFailedException: IDX10503: Signature validation failed. Keys tried: 'System.IdentityModel.Tokens.InMemorySymmetricSecurityKey
+'.
+Exceptions caught:
+ ''.
+token: '{"typ":"JWT","alg":"HS256"}.{"unique_name":"JOBUSER","context":"{\"UserName\":\"JOBUSER\",\"AppSessionID\":\"653b6f76b3414c0ea21aa8e56094d2f1\",\"UserType\":\"System\",\"UserFullName\":\"JOB USER\",\"ApplicationCode\":\"GALAXY\",\"LocationCode\":null,\"SessionTimeout\":180,\"LastLoginDate\":\"0001-01-01T00:00:00\",\"Roles\":\"JOB_USER_ROLE\",\"OTPGenerated\":false,\"AppComponentDetails\":null,\"ClientContext\":[{\"Key\":\"ClientIP\",\"Value\":\"\",\"KeyGroup\":null,\"isDefault\":null},{\"Key\":\"AlternateKey\",\"Value\":\"QLAS_480\",\"KeyGroup\":null,\"isDefault\":null}],\"TrxID\":\"28b7703a-4e69-4c59-8756-1660f98b5027\",\"Token\":null}","iss":"http://localhost:787/","aud":"653b6f76b3414c0ea21aa8e56094d2f1","exp":1643642064,"nbf":1643613264}
+RawData: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1bmlxdWVfbmFtZSI6IkpPQlVTRVIiLCJjb250ZXh0Ijoie1wiVXNlck5hbWVcIjpcIkpPQlVTRVJcIixcIkFwcFNlc3Npb25JRFwiOlwiNjUzYjZmNzZiMzQxNGMwZWEyMWFhOGU1NjA5NGQyZjFcIixcIlVzZXJUeXBlXCI6XCJTeXN0ZW1cIixcIlVzZXJGdWxsTmFtZVwiOlwiSk9CIFVTRVJcIixcIkFwcGxpY2F0aW9uQ29kZVwiOlwiR0FMQVhZXCIsXCJMb2NhdGlvbkNvZGVcIjpudWxsLFwiU2Vzc2lvblRpbWVvdXRcIjoxODAsXCJMYXN0TG9naW5EYXRlXCI6XCIwMDAxLTAxLTAxVDAwOjAwOjAwXCIsXCJSb2xlc1wiOlwiSk9CX1VTRVJfUk9MRVwiLFwiT1RQR2VuZXJhdGVkXCI6ZmFsc2UsXCJBcHBDb21wb25lbnREZXRhaWxzXCI6bnVsbCxcIkNsaWVudENvbnRleHRcIjpbe1wiS2V5XCI6XCJDbGllbnRJUFwiLFwiVmFsdWVcIjpcIlwiLFwiS2V5R3JvdXBcIjpudWxsLFwiaXNEZWZhdWx0XCI6bnVsbH0se1wiS2V5XCI6XCJBbHRlcm5hdGVLZXlcIixcIlZhbHVlXCI6XCJRTEFTXzQ4MFwiLFwiS2V5R3JvdXBcIjpudWxsLFwiaXNEZWZhdWx0XCI6bnVsbH1dLFwiVHJ4SURcIjpcIjI4Yjc3MDNhLTRlNjktNGM1OS04NzU2LTE2NjBmOThiNTAyN1wiLFwiVG9rZW5cIjpudWxsfSIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6Nzg3LyIsImF1ZCI6IjY1M2I2Zjc2YjM0MTRjMGVhMjFhYThlNTYwOTRkMmYxIiwiZXhwIjoxNjQzNjQyMDY0LCJuYmYiOjE2NDM2MTMyNjR9.Nd46qWL5j7dURpZ5CCWT8pxqlmtVfRghJlgEqdnZte0'
+   at System.IdentityModel.Tokens.JwtSecurityTokenHandler.ValidateSignature(String token, TokenValidationParameters validationParameters)
+   at System.IdentityModel.Tokens.JwtSecurityTokenHandler.ValidateToken(String securityToken, TokenValidationParameters validationParameters, SecurityToken& validatedToken)
 
 
  /Galaxy/ApiServices/SME/qapi/SME/LogVerifyEmailToQueue?VerificationCode=TA%26d6f5ca67-d57d-4fea-aa50-35bef7c90da3
