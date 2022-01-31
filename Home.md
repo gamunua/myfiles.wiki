@@ -1,3 +1,11 @@
+       
+                               
+SME_REG10075   Company Principal or Program Admin cant be a Travel Agent for the given Email 
+SME_REG10076   Email is associated with another IATA Number
+SME_REG10077   Travel Agent is already active
+
+
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=0e51d3d1-9b60-4462-985e-5e69f57a9d1e
 
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26d6f5ca67-d57d-4fea-aa50-35bef7c90da3
