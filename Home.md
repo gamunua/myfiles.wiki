@@ -1,7 +1,7 @@
        
                                
 SME_REG10075   Company Principal or Program Admin cant be a Travel Agent for the given Email 
-SME_REG10076   Email is associated with another IATA Number
+SME_REG10076   Email is associated with a different IATA Number
 SME_REG10077   Travel Agent is already active
 
 
