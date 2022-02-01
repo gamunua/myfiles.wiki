@@ -1,4 +1,11 @@
-   https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26afca7dab-f67d-459a-bbf5-eab69b570367
+  
+\\dohqdglx03\
+
+\\SWDOHD2TGLX0004
+
+
+
+ https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26afca7dab-f67d-459a-bbf5-eab69b570367
 
  QR.GALAXY.ServicesRef.ExternalServiceInterfaceSvc.dll
 
