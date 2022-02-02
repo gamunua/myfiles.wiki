@@ -1,3 +1,6 @@
+{"status":false,"errors":[{"errorCode":"SME_REG10077","errorMessage":"Travel Agent is already active"}],"templateRequest":{"notfnType":null,"sourceType":null,"sourceRef":null,"sourceCtgry":null,"isManualProcess":false,"action":"U","validationErrors":null}}
+
+
   NCP_NUMR_OF_TA
 Select *from service_log_hdr slh where slh.service_log_config_id=944 order by 1 desc
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%2668919168-6bc6-4d27-ba29-6b3e2cac4a5b
