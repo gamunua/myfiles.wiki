@@ -1,3 +1,5 @@
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26976d792b-d6fa-4531-a32f-be2326b7bb5b
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/loginpage.html?activityCode=SME
 
 
