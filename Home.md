@@ -1,4 +1,4 @@
-  
+  NCP_NUMR_OF_TA
 Select *from service_log_hdr slh where slh.service_log_config_id=944 order by 1 desc
 
 
