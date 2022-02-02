@@ -1,3 +1,5 @@
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%2690e910ce-f719-4938-bca4-d73186e048c8
+
 {"status":false,"errors":[{"errorCode":"SME_REG10077","errorMessage":"Travel Agent is already active"}],"templateRequest":{"notfnType":null,"sourceType":null,"sourceRef":null,"sourceCtgry":null,"isManualProcess":false,"action":"U","validationErrors":null}}
 
 
