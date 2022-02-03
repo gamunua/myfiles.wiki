@@ -1,3 +1,12 @@
+Timestamp: 2022-02-03 08:46:28,017                 Thread Id:[166]                Message: EXCEPTION Method :QR.GALAXY.ExternalServiceInterface.Services.ModuleServiceFactory.SME.QLAS.AddTravelCoOrdinator                Severity:FATAL                Machine:QR.GALAXY.ExternalServiceInterface.Services.ModuleServiceFactory.SME.QLAS.AddTravelCoOrdinator(:0)                Process Name:QR.Framework.Logging.QRLogger [(null)]                Exception: QR.Framework.ProxyManager.WebApiProxyResponseException: A Unauthorized (401) http exception occured. See Content for response body.
+   at QR.Framework.ProxyManager.ClientBase.EnsureSuccess(HttpResponseMessage response)
+   at QR.NGLMS.MemberMgmt.Api.Clients.MemberMgmtClient.AddTravelCoOrdinator(String channel, String profileRefernceKey, QBIZTravelCoordinator travelCoOrdinator)
+   at QR.GALAXY.ExternalServiceInterface.Services.ModuleServiceFactory.SME.QLAS.AddTravelCoOrdinator(ServiceRequest objRequest)
+                UserName: IIS APPPOOL\DefaultAppPool                Method:AddTravelCoOrdinator                Identity:                Logger:QR.Framework.Logging.QRLogger
+Timestamp: 2022-02-03 08:46:28,032                 Thread Id:[166]                Message: Proxy Helper returned a proxy with url http://galaxyuat.qatarairways.com.qa/Galaxy/ApiServices/SME/ for type QR.GALAXY.SME.Api.Clients.SMEClient                Severity:INFO                 Machine:QR.Framework.ProxyManager.APIProxyHelper.Get(:0)                Process Name:QR.Framework.Logging.QRLogger [(null)]                Exception:                 UserName: IIS APPPOOL\DefaultAppPool                Method:Get                Identity:                Logger:QR.Framework.Logging.QRLogger
+
+
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26ad6dd11f-4c60-4668-8a48-e93c68b78a36
 
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26976d792b-d6fa-4531-a32f-be2326b7bb5b
