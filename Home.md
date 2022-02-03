@@ -1,3 +1,5 @@
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%265a86b19f-e05b-42bd-a1c8-6a358f230fb3
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26f631a32b-c608-4beb-b798-175b37d1cb51
 
 Timestamp: 2022-02-03 08:46:28,017                 Thread Id:[166]                Message: EXCEPTION Method :QR.GALAXY.ExternalServiceInterface.Services.ModuleServiceFactory.SME.QLAS.AddTravelCoOrdinator                Severity:FATAL                Machine:QR.GALAXY.ExternalServiceInterface.Services.ModuleServiceFactory.SME.QLAS.AddTravelCoOrdinator(:0)                Process Name:QR.Framework.Logging.QRLogger [(null)]                Exception: QR.Framework.ProxyManager.WebApiProxyResponseException: A Unauthorized (401) http exception occured. See Content for response body.
