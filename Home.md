@@ -1,5 +1,8 @@
 pkarnam@qatarairways.com.qa
 
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%2664e6873b-17db-4b3c-a90d-be3b274e3309
+
+
 jaujero@qatarairways.com.qa
 
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%264b1b89ee-6569-445f-9b57-d902ba910a7f
