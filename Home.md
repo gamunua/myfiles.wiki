@@ -1,8 +1,5 @@
-https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26829acfda-347e-4efa-aa94-12ce6a4adcad
-
-https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26059c8a3f-8940-485d-8c84-b0c778dcc09e
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_apps/hub/ms-devlabs.team-retrospectives.home
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%267f12caa5-3a7f-4433-9a89-c4dda6a21235
+  
 
 pkarnam@qatarairways.com.qa
 
