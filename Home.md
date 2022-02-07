@@ -1,3 +1,13 @@
+2022-02-06 12:23:52.9402 [8] INFO Inside Persistence 
+2022-02-06 12:23:52.9710 [8] TRACE CorporateProfileId : 135526834 
+2022-02-06 12:23:52.9866 [8] INFO Inside Persistence 
+2022-02-06 12:23:53.0491 [8] TRACE CorporateUserLinkId : 1387 
+2022-02-06 12:23:53.1589 [8] INFO Inside Persistence 
+2022-02-06 12:23:53.2678 [8] TRACE number Of Corporates for travel Agent : 7 
+2022-02-06 12:23:53.2678 [8] INFO  PreEnrol Program CodeNCP 
+2022-02-06 12:23:53.2835 [8] INFO  PreEnrol emailIdGAMUNUTATEST1@GMAIL.COM 
+2022-02-06 12:23:53.2835 [8] INFO  PreEnrol ActivityType TAADMMUL 
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=TA%267f12caa5-3a7f-4433-9a89-c4dda6a21235
   
 
