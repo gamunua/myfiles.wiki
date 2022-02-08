@@ -1,28 +1,4 @@
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/129890
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/129571
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/97216
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/94400
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/96613
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/150313
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/94805
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/94404
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/129890
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/94400
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/129890
-
-9098e293-2b2f-4f93-81f2-f86f32c09fb9
-
-https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/151156
+ https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=5a11727c-8ef6-49d7-a7bf-b7bc59ca0649
 
 mcaringal@qatarairways.com.qa
 
