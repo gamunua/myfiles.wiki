@@ -1,5 +1,7 @@
  SubmitRetroClaim
-
+UpdateContactDetails
+UploadListOfEmployeeExcel
+FatchPassportDetailStatus
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=5a11727c-8ef6-49d7-a7bf-b7bc59ca0649
 jaujero@qatarairways.com.qa
 mcaringal@qatarairways.com.qa
