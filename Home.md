@@ -1,3 +1,68 @@
+
+                           
+                           INSERT INTO gen_error_code (module_code, 
+                           error_code, 
+                           error_warning_ind, 
+                           error_description, 
+                           created_by, 
+                           created_date, 
+                           last_modified_by, 
+                           last_modified_date, 
+                           subscriber_code)
+select module_code, 
+                           'SME_REG10075', 
+                           error_warning_ind, 
+                           'Company Principal or Program Admin cant be a Travel Agent for the given Email', 
+                           created_by, 
+                           created_date, 
+                           last_modified_by, 
+                           last_modified_date, 
+                           subscriber_code from  gen_error_code  WHERE ERROR_CODE ='LDMGT067' ;
+                           
+                           
+                            INSERT INTO gen_error_code (module_code, 
+                           error_code, 
+                           error_warning_ind, 
+                           error_description, 
+                           created_by, 
+                           created_date, 
+                           last_modified_by, 
+                           last_modified_date, 
+                           subscriber_code)
+select module_code, 
+                           'SME_REG10076', 
+                           error_warning_ind, 
+                           'Email is associated with a different IATA Number', 
+                           created_by, 
+                           created_date, 
+                           last_modified_by, 
+                           last_modified_date, 
+                           subscriber_code from  gen_error_code  WHERE ERROR_CODE ='LDMGT067' ;
+                           
+                           
+                            INSERT INTO gen_error_code (module_code, 
+                           error_code, 
+                           error_warning_ind, 
+                           error_description, 
+                           created_by, 
+                           created_date, 
+                           last_modified_by, 
+                           last_modified_date, 
+                           subscriber_code)
+select module_code, 
+                           'SME_REG10077', 
+                           error_warning_ind, 
+                           'Travel Agent is already active', 
+                           created_by, 
+                           created_date, 
+                           last_modified_by, 
+                           last_modified_date, 
+                           subscriber_code from  gen_error_code  WHERE ERROR_CODE ='LDMGT067' ;
+                           
+
+
+
+
 NCP_NUMR_OF_TA
 INSERT INTO SME_STKHOLDER_COMN( stkholder_comn_id,
                                email_type, 
