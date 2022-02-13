@@ -1,4 +1,4 @@
-
+NCP_NUMR_OF_TA
 INSERT INTO SME_STKHOLDER_COMN( stkholder_comn_id,
                                email_type, 
                                subject, 
