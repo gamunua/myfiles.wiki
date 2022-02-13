@@ -1,4 +1,45 @@
- <ContactDetailsRequest xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/QR.GALAXY.SME.DTO"><Action xmlns="http://schemas.datacontract.org/2004/07/Qraft.Common">U</Action><ValidationErrors i:nil="true" xmlns="http://schemas.datacontract.org/2004/07/Qraft.Common" /><EmailID i:nil="true" /><FFPNumber i:nil="true" /><FirstName i:nil="true" /><LastName i:nil="true" /><PageNumber>1</PageNumber><PageSize>999999999</PageSize><PassportNumber i:nil="true" /><ProductCode>BEYONDBUS</ProductCode><ValidationCode>519eb92e-6f9a-40b9-ac33-7389fae4b7ef</ValidationCode></ContactDetailsRequest>
+ {
+
+  "customerProfileId": "135526837",
+
+  "profileGuiId": "519eb92e-6f9a-40b9-ac33-7389fae4b7ef",
+
+  "employeeDetailsVO": {
+
+     "title": "mr",
+
+    "firstName": "test",
+
+    "lastName": "test",
+
+    "middleName": "test",
+
+    "dob": "2022-02-10T13:13:11.902Z",
+
+    "gender": "MALE",
+
+    "profileGuid": "519eb92e-6f9a-40b9-ac33-7389fae4b7ef",
+
+    "ffpNumber": "180013298"
+
+  },
+
+  "token": "8BMNNNm4Sfd620QwYZTVv26hq/HURvsYZ+tCEc4CjUM=",
+
+  "lastModifiedDate": "10/01/2022 12:22:22",
+
+   "uniqueTransactionId": "1qmlk32e60w2y-14263o60jgax7",
+
+    "memberTierBenefitDtlId": 0,
+
+  "benefitCode": "BEYONDBUS"
+
+
+}
+
+ 
+
+<ContactDetailsRequest xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/QR.GALAXY.SME.DTO"><Action xmlns="http://schemas.datacontract.org/2004/07/Qraft.Common">U</Action><ValidationErrors i:nil="true" xmlns="http://schemas.datacontract.org/2004/07/Qraft.Common" /><EmailID i:nil="true" /><FFPNumber i:nil="true" /><FirstName i:nil="true" /><LastName i:nil="true" /><PageNumber>1</PageNumber><PageSize>999999999</PageSize><PassportNumber i:nil="true" /><ProductCode>BEYONDBUS</ProductCode><ValidationCode>519eb92e-6f9a-40b9-ac33-7389fae4b7ef</ValidationCode></ContactDetailsRequest>
 
 Authorization
 
