@@ -1,5 +1,8 @@
 INC_AGENT_PORTAL_ACCESS
 
+"ACTIONED_USER" VARCHAR2(100), 
+	"PROFILE_REF_KEY" VARCHAR2(50), 
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_wiki/wikis/Galaxy_GlobalSales.wiki/3786/Vacation-Planner
 
   "customerProfileId": "135526837",
