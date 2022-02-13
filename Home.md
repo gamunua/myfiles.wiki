@@ -1,3 +1,5 @@
+https://apc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fazuredevops.qatarairways.com.qa%2Fdevops%2FDigital%2520Commercial%2FGalaxy_GlobalSales%2F_wiki%2Fwikis%2FGalaxy_GlobalSales.wiki%2F3786%2FVacation-Planner&data=04%7C01%7C%7Ceb48eb787ba9454f74ce08d9eed049ee%7C9d95cde8c4ec4b9c8ee2249d44b79acf%7C0%7C0%7C637803400656678904%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000&sdata=8y3y8g%2FF%2B4DmsxVNOY4FHWN19TVsB%2FjiRZUNFilkOMk%3D&reserved=0
+
  {
 
   "customerProfileId": "135526837",
