@@ -1,3 +1,17 @@
+
+INSERT INTO SME_STKHOLDER_COMN( stkholder_comn_id,
+                               email_type, 
+                               subject, 
+                               to_list, 
+                               cc_list, 
+                               active, 
+                               created_by, 
+                               created_date, 
+                               last_modified_by, 
+                               last_modified_date)VALUES(6,'TAVFY','Your Beyond Business by Qatar Airways Travel Agent account is ready for you ','gamunu@johnkeellsit.com;pkarnam@qatarairways.com.qa','gamunu@johnkeellsit.com;pkarnam@qatarairways.com.qa' ,'Y','36003',sysdate,'36003',sysdate);
+         
+
+
 INC_AGENT_PORTAL_ACCESS
 
 "ACTIONED_USER" VARCHAR2(100), 
