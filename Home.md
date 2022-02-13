@@ -1,3 +1,5 @@
+INC_AGENT_PORTAL_ACCESS
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_wiki/wikis/Galaxy_GlobalSales.wiki/3786/Vacation-Planner
 
   "customerProfileId": "135526837",
