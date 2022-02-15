@@ -1,3 +1,6 @@
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_wiki/wikis/Galaxy_GlobalSales.wiki/3786/Vacation-Planner
+
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/QLAS/_git/QLAS_API/pullrequest/27497?_a=overview
 
 
