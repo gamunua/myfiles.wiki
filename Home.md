@@ -1,3 +1,32 @@
+Nominate Travel agent admin
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/129890 
+
+Delete TA agent 
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/129571
+
+Option to re-trigger TA email verification
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/97216
+
+Sending verification email to Travel agent email 
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/94400
+
+Travel agent admin portal maximum allowable 
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/96613
+
+Sending Welcome email to Travel agent admin having more than one corporate 
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/150313
+
+Sync Ticket agent details to QLAS
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/94805
+
+
+Adding ticket agent admin email id in incentive management against the ticket agent 
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/94404
+
+
+
+
+======
 
 
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/129890
