@@ -1,3 +1,5 @@
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_wiki/wikis/Galaxy_GlobalSales.wiki/3786/Vacation-Planner
+
 preprodta@gmail.com
 
 INC8H
