@@ -1,5 +1,8 @@
 https://aempreprod.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=NCP%2627c9bc83-7858-438a-a2b1-5f870548419f
 
+
+https://aempreprod.qatarairways.com.qa/en/corporate-travel/join-now.html
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_wiki/wikis/Galaxy_GlobalSales.wiki/3786/Vacation-Planner
 
 preprodta@gmail.com
