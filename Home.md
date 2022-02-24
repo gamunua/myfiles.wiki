@@ -1,3 +1,11 @@
+ 
+TA Preprod
+socialmediawman@gmail.com
+
+Qatar@123
+
+
+
 
 SELECT    CD.First_Name , CD.Last_Name   , LH.LEAD_SUBJECT AS Company_Name , CC.COMMUNICATION_VALUE AS CPEmail,CA.Country_Code 
 FROM  LEAD_HEADER LH 
