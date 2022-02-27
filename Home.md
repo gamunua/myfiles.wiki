@@ -1,4 +1,9 @@
- 
+
+ http://swdohd2tffp0003/QLAS/ApiServices/MemberMgmt
+
+A Unauthorized (401) http exception occured. See Content for response body.:EnroleSMECorporate TARGETSYSTEMERROR
+
+
 TA Preprod
 socialmediawman@gmail.com
 
