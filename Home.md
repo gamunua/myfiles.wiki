@@ -1,5 +1,11 @@
 
- http://swdohd2tffp0003/QLAS/ApiServices/MemberMgmt
+ \\dohqdglx03\
+
+\\dohqdglx04
+
+\\SWDOHD2TGLX0004
+
+http://swdohd2tffp0003/QLAS/ApiServices/MemberMgmt
 
 A Unauthorized (401) http exception occured. See Content for response body.:EnroleSMECorporate TARGETSYSTEMERROR
 
