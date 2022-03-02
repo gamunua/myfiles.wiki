@@ -1,5 +1,7 @@
 NCP_NUMR_OF_TA
 
+curl -X POST --header 'Accept: application/json' 'http://dohqdglx04/Galaxy/ApiServices/SME/qapi/SME/RemoveTravelAgent?membershipNumber=INCBG&ticketingAgentId=9455&contactDetailsId=38277'
+
 
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/158867
 
