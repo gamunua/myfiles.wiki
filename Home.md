@@ -1,3 +1,6 @@
+https://www.qatarairways.com/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26c002e635-911f-4744-a347-b2b9996fb425
+
+
 NCP_NUMR_OF_TA
 
 curl -X POST --header 'Accept: application/json' 'http://dohqdglx04/Galaxy/ApiServices/SME/qapi/SME/RemoveTravelAgent?membershipNumber=INCBG&ticketingAgentId=9455&contactDetailsId=38277'
