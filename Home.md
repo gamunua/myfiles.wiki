@@ -1,3 +1,6 @@
+Q-rewards crediting for BB local/global CHD/INFT TKT's
+
+
 https://www.qatarairways.com/content/global/en/corporate-travel/join-now-verification.html?vid=TA%26c002e635-911f-4744-a347-b2b9996fb425
 
 
