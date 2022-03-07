@@ -1,5 +1,6 @@
 Test OTP EMAIL for BB
 
+Apreciate all once involved in carbon Off set they achieved lot in a short period.
 jgaujero@yahoo.com
 
 Q-rewards crediting for BB local/global CHD/INFT TKT's
