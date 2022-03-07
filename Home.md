@@ -1,5 +1,7 @@
 Test OTP EMAIL for BB
 
+jgaujero@yahoo.com
+
 Q-rewards crediting for BB local/global CHD/INFT TKT's
 
 
