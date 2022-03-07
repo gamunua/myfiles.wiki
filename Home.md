@@ -1,3 +1,5 @@
+Test OTP EMAIL for BB
+
 Q-rewards crediting for BB local/global CHD/INFT TKT's
 
 
