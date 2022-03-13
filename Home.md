@@ -1,3 +1,5 @@
+Reset agreement will change status to initial , do you want to continue “ Y
+
 VerifyPASyncQLASProfile
 
 mohan4951141@gmail.com
