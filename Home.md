@@ -1,5 +1,7 @@
 QR.GALAXY.CarbonOffset.InProc
 
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_build/results?buildId=41533&view=results
+
 QAC2C
 59863 Reset Main  Agreement - Before fare sheet generation 
 
