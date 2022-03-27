@@ -1,3 +1,5 @@
+\\dohqdglx03\Galaxy_Uat\ApiServices\SME\EmailTemplates
+
 Saurav.Suman@itcinfotech.com
 
 
