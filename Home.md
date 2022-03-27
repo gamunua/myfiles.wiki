@@ -1,5 +1,9 @@
 \\dohqdglx03\Galaxy_Uat\ApiServices\SME\EmailTemplates
 
+PAAdminVerifyEmailTemplate
+SMEAdminVerifyEmailForEmailIDChange
+SMEAdminVerifyEmailTemplate
+
 Saurav.Suman@itcinfotech.com
 
 
