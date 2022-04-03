@@ -1,3 +1,6 @@
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_releaseProgress?_a=release-pipeline-progress&releaseId=5339
+
+
 \\dohqdglx03\Galaxy_Uat\ApiServices\SME\EmailTemplates
 
 PAAdminVerifyEmailTemplate
