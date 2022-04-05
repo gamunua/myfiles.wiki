@@ -1,5 +1,6 @@
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_releaseProgress?_a=release-pipeline-progress&releaseId=5339
 
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=cbb3aeaa-1ec2-4665-af0a-4c77f7ba9353
 
 \\dohqdglx03\Galaxy_Uat\ApiServices\SME\EmailTemplates
 
