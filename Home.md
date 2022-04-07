@@ -1,3 +1,30 @@
+
+INQ00XI Email Format Issue
+
+shubham+1@leverageedu.com
+
+USQ0133  Internal Server Error
+ 
+
+
+500  Interna; Server
+
+FRQ0062
+ 
+ARQ000D
+
+Sync Date Issue CP_ENRLDATE_RQD
+ 
+FRQ005Y CP_ENRLDATE_RQD
+ 
+VNQ0046   CP_ENRLDATE_RQD
+ 
+MXQ0005 CP_ENRLDATE_RQD
+
+INQ00X7 CP_ENRLDATE_RQD
+ 
+
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_releaseProgress?_a=release-pipeline-progress&releaseId=5339
 
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=cbb3aeaa-1ec2-4665-af0a-4c77f7ba9353
