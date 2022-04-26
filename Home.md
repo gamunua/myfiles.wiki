@@ -1,6 +1,7 @@
  177757
 CP change not Syncing when Company has Workerdeal+BB SME
 
+BUG 150542_PA added from employee list
 
 162781 BB-LOCAL | Portal Regression Issue | Dupe Nomination
 
