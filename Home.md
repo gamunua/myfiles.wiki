@@ -1,4 +1,27 @@
- 177757
+ 
+
+For Followings  5 cases it was ​trying to Sync other day of created date and it is validating to sync same day and fix has been done in UAT and will be promoted in next QLAS Promote.
+
+
+
+
+ARQ000D
+
+
+FRQ005Y
+
+
+VNQ0046
+
+
+MXQ0005 
+
+
+INQ00X7
+
+
+
+177757
 CP change not Syncing when Company has Workerdeal+BB SME
 
 BUG 150542_PA added from employee list
