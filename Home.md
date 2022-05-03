@@ -1,5 +1,7 @@
  jaujero@qatarairways.com.qa
 
+cpchangetestga@gmail.com
+
 For Followings  5 cases it was ​trying to Sync other day of created date and it is validating to sync same day and fix has been done in UAT and will be promoted in next QLAS Promote.
 
 
