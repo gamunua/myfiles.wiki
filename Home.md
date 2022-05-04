@@ -1,3 +1,5 @@
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/125061
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=6a42ee5d-6911-44ac-870d-0a2c22747f42
 
 
