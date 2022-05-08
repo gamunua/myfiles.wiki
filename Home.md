@@ -1,3 +1,17 @@
+
+pkg_incentive_comp_pkg.SME_Retreive_Retro_ticket_pr
+
+
+ public const string IncType = "BASIC";
+ Public const string PayoutType = "MILES";
+ public const string IncModel = "BACKEND";
+ BEYONDBUS
+  LastName = ticketDetailsRequest.LastName;
+
+ remove157
+ rt.TicketNumber = Convert.ToInt64(tktNo);
+
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/180513
 
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/125061
