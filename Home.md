@@ -1,3 +1,5 @@
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=53515cdf-bb27-4300-b4a5-98c3e346607c
+
 uat.qrtest
 pkg_incentive_comp_pkg.SME_Retreive_Retro_ticket_pr
 
