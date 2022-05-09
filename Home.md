@@ -1,3 +1,5 @@
+https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=5786b911-9f1e-45ff-bd02-2af754f94029
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=53515cdf-bb27-4300-b4a5-98c3e346607c
 
 uat.qrtest
