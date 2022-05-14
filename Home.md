@@ -1,3 +1,21 @@
+ var duplicatedcpDetails = (from cd in contactDtl
+                                 join cc in contactComm on cd.ContactDetailId equals cc.ContactDetailId
+                                 join lc in ldContact on cd.ContactDetailId equals lc.ContactDetailId
+                                 join ld in leadHdr on lc.LeadHeaderId equals ld.LeadHeaderId
+                                                    
+                                 where (cc.CommunicationType == LeadConstants.CommunicationType.Email
+                                 && cc.CommunicationValue.Trim().ToUpper() == EmailId.Trim().ToUpper()
+                                 && (ld.SalesProductCode == LeadConstants.BeyondBusiness || ld.SalesProductCode == LeadConstants.NCP_PROD_CODE)
+                                 && ( ld.Status != LeadConstants.Status.REJECTED  ))
+                                  
+                                 select cd).ToList();
+
+
+
+
+
+
+
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=5786b911-9f1e-45ff-bd02-2af754f94029
 
 https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=53515cdf-bb27-4300-b4a5-98c3e346607c
