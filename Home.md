@@ -11,6 +11,24 @@
                                  select cd).ToList();
 
 
+  var fruadDetails = (from cd in contactDtl
+                                            join cc in contactComm on cd.ContactDetailId equals cc.ContactDetailId
+                                            join ih in incHdr on cd.CustomerProfileId equals ih.CustomerProfileId
+
+                                            where (cc.CommunicationType == LeadConstants.CommunicationType.Email
+                                            && cc.CommunicationValue.Trim().ToUpper() == EmailId.Trim().ToUpper()
+                                            && ih.Status == INCConstants.STATUS_TERMINATED)
+
+                                            select cd);
+
+
+                        if (fruadDetails != null && fruadDetails.Any())
+                        {
+                            errorCode = 3;
+                            return errorCode;
+                        }
+
+
 
 
 
