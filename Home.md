@@ -1,4 +1,6 @@
- var duplicatedcpDetails = (from cd in contactDtl
+ SME_REG10079  Email is already added for the same IATA
+
+var duplicatedcpDetails = (from cd in contactDtl
                                  join cc in contactComm on cd.ContactDetailId equals cc.ContactDetailId
                                  join lc in ldContact on cd.ContactDetailId equals lc.ContactDetailId
                                  join ld in leadHdr on lc.LeadHeaderId equals ld.LeadHeaderId
