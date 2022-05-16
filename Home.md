@@ -1,5 +1,9 @@
  SME_REG10079  Email is already added for the same IATA
 
+SME_REG10078 Same Email Id cant be duplicated
+SME_REG10075 Company Principal or Program Admin cant be a Travel Agent for the given Email
+SME_REG10076 Email is associated with a different IATA Number
+
 var duplicatedcpDetails = (from cd in contactDtl
                                  join cc in contactComm on cd.ContactDetailId equals cc.ContactDetailId
                                  join lc in ldContact on cd.ContactDetailId equals lc.ContactDetailId
