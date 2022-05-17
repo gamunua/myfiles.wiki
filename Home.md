@@ -1,4 +1,10 @@
- SME_REG10079  Email is already added for the same IATA
+ https://qrb2bpassenger--uat.my.salesforce.com/
+https://workbench.developerforce.com/login.php?startUrl=%2Fdescribe.php
+ 
+
+
+
+SME_REG10079  Email is already added for the same IATA
 
 SME_REG10078 Same Email Id cant be duplicated
 SME_REG10075 Company Principal or Program Admin cant be a Travel Agent for the given Email
