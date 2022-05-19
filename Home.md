@@ -1,4 +1,12 @@
- 157] INFO  ContactDetailId   332237 
+ <ContactDetailsInput xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/QR.GALAXY.SME.DTO"><ContactDetails><InputContactDetail><Action>string</Action><BusinessPhone>string</BusinessPhone><CallingBusinessCountryCode>string</CallingBusinessCountryCode><CallingMobileCountryCode>string</CallingMobileCountryCode><ContactCommunications><InputContactCommunication><Action xmlns="http://schemas.datacontract.org/2004/07/Qraft.Common">string</Action><ValidationErrors xmlns="http://schemas.datacontract.org/2004/07/Qraft.Common"><Properties><Property><Errors><Error><ErrorMessage>string</ErrorMessage><ErrorMsgParams xmlns:d11p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays"><d11p1:string>string</d11p1:string></ErrorMsgParams></Error></Errors><ProperyName>string</ProperyName></Property></Properties><TypeName>string</TypeName></ValidationErrors><Active>string</Active><CommunicationType>string</CommunicationType><CommunicationValue>string</CommunicationValue><Preferred>string</Preferred></InputContactCommunication></ContactCommunications><DOB>2022-05-19T07:39:01.572Z</DOB><Department>string</Department><EmailAddress>string</EmailAddress><FFPNo>string</FFPNo><FirstName>string</FirstName><IsProgramAdmin>true</IsProgramAdmin><IsSMEAdmin>true</IsSMEAdmin><JobTitle>string</JobTitle><LastName>string</LastName><MobileNumber>string</MobileNumber><PassportExpiryDate>2022-05-19T07:39:01.572Z</PassportExpiryDate><PassportIssuedCountry>string</PassportIssuedCountry><PassportNO>string</PassportNO><Title>string</Title><ValidationCode>string</ValidationCode></InputContactDetail></ContactDetails><ValidationCode>string</ValidationCode></ContactDetailsInput> 
+
+
+
+
+
+
+
+157] INFO  ContactDetailId   332237 
 2022-05-18 11:50:05.4271 [157] INFO  FirstName   pavan 
 
 ncptwo36@gmail.com
