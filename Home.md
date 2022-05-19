@@ -1,4 +1,29 @@
-<ContactDetailsInput xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.datacontract.org/2004/07/QR.GALAXY.SME.DTO"><ContactDetails><InputContactDetail><Action>M</Action><BusinessPhone>93-444444</BusinessPhone><CallingBusinessCountryCode>AF</CallingBusinessCountryCode><CallingMobileCountryCode>AF</CallingMobileCountryCode><ContactCommunications i:nil="true" /><DOB>0001-01-01T00:00:00</DOB><Department /><EmailAddress>gamunupa2@gmail.com</EmailAddress><FFPNo /><FirstName>Gamunu</FirstName><IsProgramAdmin>true</IsProgramAdmin><IsSMEAdmin>false</IsSMEAdmin><JobTitle>PA Admin Test</JobTitle><LastName>Test</LastName><MobileNumber>93-44444444</MobileNumber><PassportExpiryDate>2022-05-03T00:00:00</PassportExpiryDate><PassportIssuedCountry>AF</PassportIssuedCountry><PassportNO>444</PassportNO><Title>MR</Title><ValidationCode>ec61b025-47dc-4145-9333-4c3b772086f4</ValidationCode></InputContactDetail></ContactDetails><ValidationCode>40ad1c93-c60e-4e56-b7b3-04fc2941fcbb</ValidationCode></ContactDetailsInput> 
+{
+  "validationCode": "40ad1c93-c60e-4e56-b7b3-04fc2941fcbb",
+  "contactDetails": [
+    {
+      "action": "M",
+      "title": "MR",
+      "dob": "",
+      "callingBusinessCountryCode": "AF",
+      "businessPhone": "93-444444",
+      "passportNO": "444",
+      "passportExpiryDate": "03-MAY-2022",
+      "passportIssuedCountry": "AF",
+      "ffpNo": "",
+      "firstName": "Gamunu",
+      "lastName": "Test",
+      "emailAddress": "gamunupa2@gmail.com",
+      "isSMEAdmin": false,
+      "isProgramAdmin": true,
+      "callingMobileCountryCode": "AF",
+      "mobileNumber": "93-44444444",
+      "jobTitle": "PA Admine Test",
+      "department": "",
+      "validationCode": "ec61b025-47dc-4145-9333-4c3b772086f4"
+    }
+  ]
+}
 
 
 
