@@ -1,3 +1,159 @@
+
+·         AccountGoldenID__c
+
+·         AccountId
+
+·         AssistantGoldenID__c
+
+·         AssistantName
+
+·         AssistantPhone
+
+·         Assistant_Name__c
+
+·         Birthdate
+
+·         Calling_Code_Mobile__c
+
+·         Calling_Code_Phone__c
+
+·         CreatedById
+
+·         CreatedDate
+
+·         Customer_Active__c
+
+·         Customer_Primary_Contact__c
+
+·         Department
+
+·         Description
+
+·         Effective_from__c
+
+·         Effective_to__c
+
+·         Email
+
+·         EmailBouncedDate
+
+·         EmailBouncedReason
+
+·         Fax
+
+·         FirstName
+
+·         GoldenID__c
+
+·         HomePhone
+
+·         Id
+
+·         IndividualId
+
+·         IsDeleted
+
+·         IsEmailBounced
+
+·         Jigsaw
+
+·         JigsawContactId
+
+·         LastActivityDate
+
+·         LastCURequestDate
+
+·         LastCUUpdateDate
+
+·         LastModifiedById
+
+·         LastModifiedDate
+
+·         LastName
+
+·         LastReferencedDate
+
+·         LastViewedDate
+
+·         LeadSource
+
+·         MailingAddress
+
+·         MailingCity
+
+·         MailingCountry
+
+·         MailingCountryCode
+
+·         MailingGeocodeAccuracy
+
+·         MailingLatitude
+
+·         MailingLongitude
+
+·         MailingPostalCode
+
+·         MailingState
+
+·         MailingStateCode
+
+·         MailingStreet
+
+·         Marketing_Opt_in__c
+
+·         MasterRecordId
+
+·         MobilePhone
+
+·         Name
+
+·         OtherAddress
+
+·         OtherCity
+
+·         OtherCountry
+
+·         OtherCountryCode
+
+·         OtherGeocodeAccuracy
+
+·         OtherLatitude
+
+·         OtherLongitude
+
+·         OtherPhone
+
+·         OtherPostalCode
+
+·         OtherState
+
+·         OtherStateCode
+
+·         OtherStreet
+
+·         OwnerId
+
+·         Phone
+
+·         PhotoUrl
+
+·         Portal_Role__c
+
+·         QR_Status__c
+
+·         ReportsToGoldenID__c
+
+·         ReportsToId
+
+·         Salutation
+
+·         SystemModstamp
+
+·         Title
+
+·         Verified_Date__c
+
+
 [12:27 PM] Romesh Mohan Benjamin
 old email - imranshaukat2000@gmail.com
 
