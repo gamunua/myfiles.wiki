@@ -1,29 +1,6 @@
-{
-  "validationCode": "40ad1c93-c60e-4e56-b7b3-04fc2941fcbb",
-  "contactDetails": [
-    {
-      "action": "M",
-      "title": "MR",
-      "dob": "",
-      "callingBusinessCountryCode": "AF",
-      "businessPhone": "93-444444",
-      "passportNO": "444",
-      "passportExpiryDate": "03-MAY-2022",
-      "passportIssuedCountry": "AF",
-      "ffpNo": "",
-      "firstName": "Gamunu",
-      "lastName": "Test",
-      "emailAddress": "gamunupa2@gmail.com",
-      "isSMEAdmin": false,
-      "isProgramAdmin": true,
-      "callingMobileCountryCode": "AF",
-      "mobileNumber": "93-44444444",
-      "jobTitle": "PA Admine Test",
-      "department": "",
-      "validationCode": "ec61b025-47dc-4145-9333-4c3b772086f4"
-    }
-  ]
-}
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_sprints/backlog/Corporate%20Portal/Galaxy_GlobalSales/Corporate%20Portal/CP%20Sprint%2041?workitem=169593
+
+169593 Sync from Portal to SF when Program Admin is added from Portal for contact creation.
 
 
 
