@@ -1,3 +1,12 @@
+[12:27 PM] Romesh Mohan Benjamin
+old email - imranshaukat2000@gmail.com
+
+[12:27 PM] Romesh Mohan Benjamin
+new email - imran@fortix.co.uk
+
+
+
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_sprints/backlog/Corporate%20Portal/Galaxy_GlobalSales/Corporate%20Portal/CP%20Sprint%2041?workitem=169593
 
 169593 Sync from Portal to SF when Program Admin is added from Portal for contact creation.
