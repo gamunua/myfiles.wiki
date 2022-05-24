@@ -1,4 +1,158 @@
+public async Task<HttpResponseMessage> InsertNewContactToSF()
 
+        {
+
+            try
+
+            {
+
+ 
+
+                var client = CreateClient();
+
+                _logger.LogInformation(client.ClientId + client.ClientSecret);
+
+                var login = await client.loginsf();
+
+                _logger.LogInformation("login:" + login);
+
+                _logger.LogInformation(client.AuthToken + client.InstanceUrl);
+
+                string hh = System.DateTime.Now.ToString("yyyy-MM-dd hh:mm:ss");
+
+               
+
+                var cont = new
+
+                {
+
+                    AccountId = "0018L000006nvvSQAQ",
+
+                    Verified_Date__c = Convert.ToDateTime(hh),
+
+                    FirstName = "Anup",
+
+                    LastName="Test",
+
+                    Email="[test@test12234h.com](mailto:test@test12234h.com)",
+
+                    Portal_Role__c= "PROGRAMADMIN"
+
+                };
+
+ 
+
+                string webProxyHost = ConfigurationManager.AppSettings["WebProxyHost"];
+
+                string webProxyPort = ConfigurationManager.AppSettings["WebProxyPort"];
+
+                _logger.LogInformation(webProxyHost);
+
+                _logger.LogInformation(webProxyPort);
+
+                HttpClientHandler httpClientHandler = new HttpClientHandler()
+
+                {
+
+                    Proxy = new WebProxy(string.Format("{0}:{1}", webProxyHost, webProxyPort), false)
+
+                    {
+
+                        Credentials = new NetworkCredential(
+
+                        userName: @"T21419",
+
+                        password: "Aridni!190")
+
+                    },
+
+                    PreAuthenticate = false,
+
+                    UseDefaultCredentials = false,
+
+                    Credentials = new NetworkCredential(
+
+                        userName: @"T21419",
+
+                        password: "Aridni!190")
+
+                };
+
+                var response = client.CreateRecord(new HttpClient(httpClientHandler), JsonConvert.SerializeObject(cont), "Contact");
+
+                string responseMessage = response.Content.ReadAsStringAsync().Result;
+
+                if (response.IsSuccessStatusCode)
+
+                {
+
+                    dynamic obj1 = JsonConvert.DeserializeObject<dynamic>(responseMessage);
+
+                    _logger.LogInformation("Record Updated successfully ");
+
+                }
+
+                else
+
+                {
+
+                    dynamic obj1 = JsonConvert.DeserializeObject<dynamic>(responseMessage);
+
+                   
+
+                }
+
+            }
+
+            catch (AggregateException ex)
+
+            {
+
+ 
+
+                foreach (var item in ex.InnerExceptions)
+
+                {
+
+                    _logger.LogError(ex.ToString());
+
+                    _logger.LogError(ex.Message.ToString());
+
+                }
+
+                return new HttpResponseMessage(HttpStatusCode.BadRequest);
+
+            }
+
+            return new HttpResponseMessage(HttpStatusCode.OK);
+
+        }
+
+public HttpResponseMessage CreateRecord(HttpClient client, string createMessage, string recordType)
+
+        {
+
+            HttpContent contentCreate = new StringContent(createMessage, Encoding.UTF8, "application/json");
+
+            string uri = $"{InstanceUrl}/services/data/v53.0/sobjects/{recordType}";
+
+            //string uri = $"{InstanceUrl} {API_ENDPOINT}sobjects/{recordType}";
+
+            HttpRequestMessage requestCreate = new HttpRequestMessage(HttpMethod.Post, uri);
+
+            requestCreate.Headers.Add("Authorization", "Bearer " + AuthToken);
+
+            requestCreate.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+
+            requestCreate.Content = contentCreate;
+
+ 
+
+            HttpResponseMessage response = client.SendAsync(requestCreate).Result;
+
+            return response;
+
+        }
 ·
 
 \\dohqdglx02\Galaxy_Test\Shared\Gopinath
