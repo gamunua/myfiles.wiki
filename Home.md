@@ -1,3 +1,12 @@
+ var taskList = new List<Task>();
+                                taskList.Add(Task.Run(() =>
+                                {
+                                    var result = UpdateContactVerifiationToSF(verifyEmailOutput.contactDetailGoldenId, verifyEmailOutput.contactVerifiedDate).Result;                                   
+                                }));
+                                Task.WaitAll(taskList.ToArray());      
+
+
+
 public async Task<HttpResponseMessage> InsertNewContactToSF()
 
         {
