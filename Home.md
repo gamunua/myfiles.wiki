@@ -1,3 +1,11 @@
+
+Update
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/185726
+
+Create
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/185747
+
+
  https://[azuredevops.qatarairways.com.qa](https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/185726)/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/185726
 
 var taskList = new List<Task>();
