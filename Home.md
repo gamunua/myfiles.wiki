@@ -1,3 +1,22 @@
+<add key="WebProxyHost" value="proxy.qatarairways.com.qa"/>
+
+    <add key="WebProxyPort" value="8080"/>
+
+    <add key="LOGIN_ENDPOINT" value="https://galaxyapigwuat.qatarairways.com.qa/sfuat_token/token" />
+
+    <add key="API_ENDPOINT" value="https://galaxyapigwuat.qatarairways.com.qa" />
+
+    <add key="username" value="integration_user@qatarairways.com.qa.uat" />
+
+    <add key="password" value="SfGblSal#22aUFQdO7U00a5LMPPcz0Z08J9F" />
+
+    <add key="token" value="token" />
+
+    <add key="clientId" value="3MVG9ooRt4uZ_3Tmelj9rTSeK9HgrlAniRcfKSRDQrMyQuZ4WB.SgQr9ksiH7jP5AONNjn4nszeYdjGqIhy1J" />
+
+    <add key="clientSecret" value="F9C229DA810A00B1D8514F77EDF15A87230F25702BB600039035EA4A74C0B216" />
+
+
 
 Update
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/185726
