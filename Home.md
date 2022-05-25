@@ -1,3 +1,37 @@
+<SaveEmployeeRequest
+	xmlns:i="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://schemas.datacontract.org/2004/07/QR.GALAXY.SME.DTO">
+	<ContactDetails>
+		<InputContactDetail>
+			<Action>I</Action>
+			<BusinessPhone>+1-6565856766</BusinessPhone>
+			<CallingBusinessCountryCode i:nil="true" />
+			<CallingMobileCountryCode i:nil="true" />
+			<ContactCommunications i:nil="true" />
+			<DOB>2000-12-01T00:00:00</DOB>
+			<Department>IT</Department>
+			<EmailAddress />
+			<FFPNo />
+			<FirstName>mdsa</FirstName>
+			<IsProgramAdmin>false</IsProgramAdmin>
+			<IsSMEAdmin>false</IsSMEAdmin>
+			<JobTitle>IT</JobTitle>
+			<LastName>dddj</LastName>
+			<MobileNumber>+1-6565856766</MobileNumber>
+			<PassportExpiryDate>2022-05-25T00:00:00</PassportExpiryDate>
+			<PassportIssuedCountry>AL</PassportIssuedCountry>
+			<PassportNO>kjkb34</PassportNO>
+			<Title>CAPT</Title>
+			<ValidationCode i:nil="true" />
+		</InputContactDetail>
+	</ContactDetails>
+	<ProductCode i:nil="true" />
+	<ValidationCode>a51f4b0d-6d9a-4da9-8cec-b469a3f5e02c</ValidationCode>
+</SaveEmployeeRequest> 
+
+
+
+
 <add key="WebProxyHost" value="proxy.qatarairways.com.qa"/>
 
     <add key="WebProxyPort" value="8080"/>
