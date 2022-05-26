@@ -1,3 +1,6 @@
+[{"message":"Unable to create/update fields: IsDeleted. Please check the security settings of this field and verify that it is read/write for your profile or permission set.","errorCode":"INVALID_FIELD_FOR_INSERT_UPDATE","fields":["IsDeleted"]}]
+
+
 0038L000003zy1tQAA
 
 ACTIVE/INACTIVE
