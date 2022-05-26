@@ -1,3 +1,6 @@
+ACTIVE/INACTIVE
+QR_Status__c 
+
 <SaveEmployeeRequest
 	xmlns:i="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns="http://schemas.datacontract.org/2004/07/QR.GALAXY.SME.DTO">
