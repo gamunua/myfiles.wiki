@@ -1,3 +1,10 @@
+[2:08 PM] Gopinath Varadharaj Anbukkarasu
+[ganbukkarasu@qatarairways.com.qa](mailto:ganbukkarasu@qatarairways.com.qa)
+
+[2:08 PM] Gopinath Varadharaj Anbukkarasu
+[Iamgopi@5](mailto:Iamgopi@5)
+
+
 [ { "message" : "Portal Role: bad value for restricted picklist field: PROGRAMADMIN", "errorCode" : "INVALID_OR_NULL_FOR_RESTRICTED_PICKLIST", "fields" : [ "Portal_Role__c" ] } ]
 
 PROGRAMADMIN
