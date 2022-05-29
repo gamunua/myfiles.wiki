@@ -1,3 +1,5 @@
+[ { "message" : "Portal Role: bad value for restricted picklist field: PROGRAMADMIN", "errorCode" : "INVALID_OR_NULL_FOR_RESTRICTED_PICKLIST", "fields" : [ "Portal_Role__c" ] } ]
+
 PROGRAMADMIN
 
 
