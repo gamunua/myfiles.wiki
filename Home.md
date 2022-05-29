@@ -1,4 +1,6 @@
- https://aemuat.qatarairways.com.qa/en/corporate-travel/join-now.html
+ https://qrb2bpassenger--uat.my.salesforce.com/
+
+https://aemuat.qatarairways.com.qa/en/corporate-travel/join-now.html
 
 1c87342f-3b29-48cb-9fd4-e2381f108fec
 
