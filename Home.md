@@ -1,3 +1,13 @@
+pi_product_code BEYONDBUS  
+pi_customer_type CORP
+pi_created_from 02/02/2019
+pi_created_to 02/02/2022
+pi_application_code GALAXY
+pi_user_name 25852  
+
+pi_soto_ind  N
+pi_page_number 1
+pi_page_size
 pkg_incentive_20.Incentive_BB_search_pr
 
 
