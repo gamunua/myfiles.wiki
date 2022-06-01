@@ -1,3 +1,5 @@
+https://[aemuat.qatarairways.com.qa](https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=NCP%26c88174b7-b6eb-45d8-97f3-2a8805399180)/content/global/en/corporate-travel/join-now-verification.html?vid=NCP%26c88174b7-b6eb-45d8-97f3-2a8805399180
+
 pi_product_code BEYONDBUS  
 pi_customer_type CORP
 pi_created_from 02/02/2019
