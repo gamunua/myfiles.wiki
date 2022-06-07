@@ -1,3 +1,5 @@
+sandra.papadopoulos@tdk.com
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_git/CorporatePortal/pullrequest/33895
 
 https://aemuat.qatarairways.com.qa/en/corporate-travel/join-now.html
