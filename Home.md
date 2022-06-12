@@ -1,3 +1,6 @@
+anandku@virtusa.com
+spvenugopal@qatarairways.com.qa
+
 sisaha@cog.qatarairways.com.qa
 
 SELECT * FROM notification_hdr H WHERE H.SOURCE_CTGRY ='CPEMAILID' ORDER BY 1 desc;
