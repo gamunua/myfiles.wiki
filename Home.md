@@ -1,3 +1,7 @@
+
+SELECT * FROM notification_hdr H WHERE H.SOURCE_CTGRY ='CPEMAILID' ORDER BY 1 desc;
+SELECT * FROM notification_hdr H WHERE H.SOURCE_REF  LIKE '%7702|64797%' ORDER BY 1 desc;
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_git/SalesIncentivePrograms/pullrequest/34076
 
 CPEMAILID   no excuting
