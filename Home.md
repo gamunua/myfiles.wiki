@@ -1,3 +1,4 @@
+sisaha@cog.qatarairways.com.qa
 
 SELECT * FROM notification_hdr H WHERE H.SOURCE_CTGRY ='CPEMAILID' ORDER BY 1 desc;
 SELECT * FROM notification_hdr H WHERE H.SOURCE_REF  LIKE '%7702|64797%' ORDER BY 1 desc;
