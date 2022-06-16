@@ -1,5 +1,7 @@
 193642 BUG 193643 
 
+FetchCompanyDetailsandTA 
+
 FetchEmployeeDetails
 
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_git/SalesIncentivePrograms/pullrequest/34296?_a=overview
