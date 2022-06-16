@@ -1,3 +1,8 @@
+https://[azuredevops.qatarairways.com.qa]
+Galaxy_fwk
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/_packaging/Galaxy_fwk/nuget/v3/index.json)/devops/Digital%20Commercial/_packaging/Galaxy_fwk/nuget/v3/index.json
+
+
 193642 BUG 193643 
 
 FetchCompanyDetailsandTA 
