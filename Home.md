@@ -1,3 +1,24 @@
+[12:00 PM] K. Jahabar Ali
+
+Products
+
+
+[12:00 PM] K. Jahabar Ali
+
+http://dohqdglx08/Products/nuget
+
+
+[12:01 PM] K. Jahabar Ali
+
+Framework
+
+
+[12:01 PM] K. Jahabar Ali
+
+http://dohqdglx08/Framework/nuget/
+
+
+
 https://[azuredevops.qatarairways.com.qa]
 Galaxy_fwk
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/_packaging/Galaxy_fwk/nuget/v3/index.json)/devops/Digital%20Commercial/_packaging/Galaxy_fwk/nuget/v3/index.json
