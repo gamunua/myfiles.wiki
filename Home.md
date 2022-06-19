@@ -1,3 +1,5 @@
+testchonjune1902@outlook.com
+
 GetQLASTierCode(string galaxyTier)
         public const string GALAXY_TIER_ACCELARATE = "ACCELARATE";
         public const string GALAXY_TIER_ASCENT = "ASCENT";
