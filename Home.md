@@ -1,3 +1,12 @@
+
+        public const string GALAXY_TIER_ACCELARATE = "ACCELARATE";
+        public const string GALAXY_TIER_ASCENT = "ASCENT";
+        public const string GALAXY_TIER_ELEVATE = "ELEVATE";
+        public const string GALAXY_TIER_GOLD = "GOLD";
+        public const string GALAXY_TIER_PLATINUM = "PLAT";
+        public const string GALAXY_TIER_PLATINUMPLUS = "PLATPLUS";
+
+
 [12:00 PM] K. Jahabar Ali
 
 Products
