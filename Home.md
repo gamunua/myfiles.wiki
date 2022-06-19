@@ -1,4 +1,4 @@
-
+GetQLASTierCode(string galaxyTier)
         public const string GALAXY_TIER_ACCELARATE = "ACCELARATE";
         public const string GALAXY_TIER_ASCENT = "ASCENT";
         public const string GALAXY_TIER_ELEVATE = "ELEVATE";
