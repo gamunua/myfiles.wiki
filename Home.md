@@ -1,3 +1,35 @@
+{
+  "validationCode": "8e44abe-06c3-42f7-934b-b262f5fcaee0",
+  "contactDetails": [
+    {
+      "action": "I",
+      "title": "MR",
+      "dob": "2022-05-25T06:29:18.497Z",
+      "callingBusinessCountryCode": "IN",
+      "businessPhone": "IN(+91)-1233463466",
+      "passportNO": "567854",
+      "passportExpiryDate": "2022-05-25T06:29:18.497Z",
+      "passportIssuedCountry": "IN",
+      "ffpNo": "string",
+      "firstName": "Gamunu",
+      "lastName": "Amunugama",
+      "emailAddress": "gamunuSFTest@gmail.com",
+      "isSMEAdmin": false,
+      "isProgramAdmin": true,
+      "mobileNumber": "IN(+91)-4553463466",
+      "callingMobileCountryCode": "IN",
+      "jobTitle": "Test",
+      "department": "Test",
+      "validationCode": "",
+      "sfGoldenId": "string",
+      "sfAccountGoldenId": "string",
+      "contactCommunications": [
+      ]
+    }
+  ]
+}
+
+
 testchonjune1902@outlook.com
 
 GetQLASTierCode(string galaxyTier)
