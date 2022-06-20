@@ -1,3 +1,10 @@
+ErrorCode<ERRCA0017>:SubStatus<ES0006>:T
+ere is a temporary failure. Please retry later. (One or more specified Cache servers are unavailable, 
+which could be caused by busy network or servers. Ensure that security permission has been granted 
+for this client account on the cluster and that the AppFabric Caching Service is allowed through
+ the firewall on all cache hosts. Retry later.)
+
+
 {
       "AccountId" = "0018L000007R41sQAC",
                 "FirstName" = "Gamunu",
