@@ -1,3 +1,5 @@
+SaveAdminDetails 
+
 {
   "validationCode": "8e44abe-06c3-42f7-934b-b262f5fcaee0",
   "contactDetails": [
