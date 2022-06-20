@@ -1,3 +1,6 @@
+services/data/v53.0/sobjects/{recordType}
+
+
 SaveAdminDetails 
 
 {
