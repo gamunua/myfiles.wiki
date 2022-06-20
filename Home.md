@@ -1,3 +1,18 @@
+{
+      "AccountId" = "0018L000007R41sQAC",
+                "FirstName" = "Gamunu",
+                    "LastName" = "",
+                    "Salutation" = "",
+                    "Birthdate" = "",           
+                    "Department" = "Dev",
+                    "Email" = "",
+                    "Calling_Code_Mobile__c = "IN(+91)-",
+                    "Calling_Code_Phone__c  = "IN(+91)-",
+                    "MobilePhone = "0789665",
+                    "Phone" = "09876333",
+                    "Portal_Role__c" = "PAADMIN"
+}
+
 services/data/v53.0/sobjects/{recordType}
 
 
