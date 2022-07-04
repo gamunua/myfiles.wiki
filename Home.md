@@ -1,4 +1,10 @@
- shenry@afreximbank.com 
+ Now Salesforce is sending Portal Role in "BB_Role__c":"SMEADMIN" instead of "Portal_Role__c":"PAADMIN". Are you aware of this change? Should we change our code  to read Portal role from this new field  ?
+
+ 
+
+
+
+shenry@afreximbank.com 
 
 SELECT * FROM Mst_Code_Dtl   CDD WHERE CDD.CODE_TYPE  ='INDSTRYTYP' AND   ACTIVE ='Y' 
 
