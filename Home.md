@@ -1,5 +1,5 @@
- Now Salesforce is sending Portal Role in "BB_Role__c":"SMEADMIN" instead of "Portal_Role__c":"PAADMIN". Are you aware of this change? Should we change our code  to read Portal role from this new field  ?
 
+qr.suman45@gmail.com
  
 
 
