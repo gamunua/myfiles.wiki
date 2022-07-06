@@ -1,5 +1,7 @@
 
-qr.suman45@gmail.com
+daya123@gmail.com
+
+Qatar@123
  
 [beyondbusiness@qatarairways.com.qa](mailto:beyondbusiness@qatarairways.com.qa).
 
