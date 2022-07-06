@@ -1,4 +1,6 @@
 
+ sf responseMessage   [{"message":"No such column 'Customer_Active__c' on sobject of type Contact","errorCode":"INVALID_FIELD"}] 
+
 daya123@gmail.com
 
 Contact_Passport_Dtl
