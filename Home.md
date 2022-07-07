@@ -1,5 +1,7 @@
 
- sf responseMessage   [{"message":"No such column 'Customer_Active__c' on sobject of type Contact","errorCode":"INVALID_FIELD"}] 
+  Customer_Active__C to Portal_Access__c
+
+sf responseMessage   [{"message":"No such column 'Customer_Active__c' on sobject of type Contact","errorCode":"INVALID_FIELD"}] 
 
 daya123@gmail.com
 
