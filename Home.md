@@ -1,6 +1,6 @@
 globalqtest@gmail.com
   
-
+[acheivebb.global@gmail.com/Qatar@123](mailto:acheivebb.global@gmail.com/Qatar@123)
 Customer_Active__C to Portal_Access__c
 
 sf responseMessage   [{"message":"No such column 'Customer_Active__c' on sobject of type Contact","errorCode":"INVALID_FIELD"}] 
