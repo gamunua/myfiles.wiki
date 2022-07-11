@@ -1,3 +1,8 @@
+select * from contacts_stage order by 1 desc
+select * from accounts_stage order by 1 desc;
+select * from ibm_mq_log where created_date > '30-JUN-22' order by 3 desc;
+
+
 globalqtest@gmail.com
   
 [acheivebb.global@gmail.com/Qatar@123](mailto:acheivebb.global@gmail.com/Qatar@123)
