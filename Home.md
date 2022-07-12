@@ -1,3 +1,7 @@
+?vid=414497cb-3a76-4df5-9ad2-54a6f1e8eec6
+vid=1cdbde9a-4662-4aa4-b7ad-250d42deec33
+vid=dd1a3f85-a921-42b6-96d4-7149aa341969
+
 select * from contacts_stage order by 1 desc
 select * from accounts_stage order by 1 desc;
 select * from ibm_mq_log where created_date > '30-JUN-22' order by 3 desc;
