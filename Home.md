@@ -1,3 +1,5 @@
+[globalpasf@gmail.com](mailto:globalpasf@gmail.com)
+
 https://[aemuat.qatarairways.com.qa](https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/reset-password.html?activityCode=SME&token=XE454389427MPU988195RVC9113G950I975&platform=QLAS)/content/global/en/corporate-travel/reset-password.html?activityCode=SME&token=XE454389427MPU988195RVC9113G950I975&platform=QLAS
 
 
