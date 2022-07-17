@@ -1,3 +1,5 @@
+https://[aemuat.qatarairways.com.qa](https://aemuat.qatarairways.com.qa/content/global/en/corporate-travel/join-now-verification.html?vid=4ac1eafd-cd18-44f5-8edb-a4e1b9387046)/content/global/en/corporate-travel/join-now-verification.html?vid=4ac1eafd-cd18-44f5-8edb-a4e1b9387046
+
 [globalpasf@gmail.com](mailto:globalpasf@gmail.com)
 
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/150391
