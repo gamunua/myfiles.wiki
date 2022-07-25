@@ -1,3 +1,10 @@
+
+SELECT ih.*, ih.sales_product_code, LH.Sales_Product_Code, LH.LEAD_HEADER_ID,LH.LEAD_SUBJECT ,LH.Created_Date FROM 
+Offer_Deal_Codes  ODC  inner JOIN Account_Subscriptions ACCS ON ODC.ACCOUNT_SUBSCRIPTION_ID = ACCS.ACCOUNT_SUBSCRIPTION_ID
+INNER JOIN Lead_Header  LH ON ACCS.CUSTOMER_PROFILE_ID  = LH.CUSTOMER_PROFILE_ID
+inner join Inc_Hdr  ih  ON ODC.INC_HDR_ID = ih.inc_hdr_id
+WHERE ODC.PROFILE_REF_KEY ='324908a5-28bb-4989-9493-4bc640f00473';  
+
 productCode: "BEYONDBUS"
 validationCode: "324908a5-28bb-4989-9493-4bc640f00473"
 
