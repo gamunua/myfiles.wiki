@@ -1,5 +1,6 @@
 srh_corp_employees_pr
 
+SELECT * FROM Ls_Member_Travel_Crdnator LC WHERE LC.Email_Id = 'localcp22@gmail.com' 
 07086816-8e5c-4b38-81c0-b5c023a83ecf
 
 Select  inc.sales_product_code, LH.Sales_Product_Code, LH.LEAD_HEADER_ID from offer_deal_codes odc ,inc_hdr inc ,lead_header lh where odc.inc_hdr_id=inc.inc_hdr_id and inc.source_reference=lh.lead_header_id
