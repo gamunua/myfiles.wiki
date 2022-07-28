@@ -1,5 +1,7 @@
 srh_corp_employees_pr
 
+EFFECTIVE_FROM__C and EFFECTIVE_TO__C
+
 SELECT * FROM Ls_Member_Travel_Crdnator LC WHERE LC.Email_Id = 'localcp22@gmail.com' 
 07086816-8e5c-4b38-81c0-b5c023a83ecf
 
