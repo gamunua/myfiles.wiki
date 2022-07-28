@@ -1,5 +1,5 @@
 srh_corp_employees_pr
-
+Effective_from__c and Effective_to__c
 EFFECTIVE_FROM__C and EFFECTIVE_TO__C
 
 SELECT * FROM Ls_Member_Travel_Crdnator LC WHERE LC.Email_Id = 'localcp22@gmail.com' 
