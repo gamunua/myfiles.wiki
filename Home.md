@@ -1,3 +1,6 @@
+I submitted  until tariff for the Account  SMITH TECHNOLOGIES and contact CP - [cpsmithbb@gmail.com](mailto:cpsmithbb@gmail.com)
+
+
 Effective_from__c and Effective_to__c
 
 
