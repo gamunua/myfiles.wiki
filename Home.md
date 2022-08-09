@@ -1,4 +1,5 @@
 ('USQ0174','USQ0175')
+select * from service_log_hdr sl where sl.source_reference = 51333 order by 1 desc
 
 cb4d3834-9125-49ef-bf86-7d2e769ab3af
 
