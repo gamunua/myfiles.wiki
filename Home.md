@@ -2,6 +2,8 @@
 
 cb4d3834-9125-49ef-bf86-7d2e769ab3af
 
+2c389b24-b509-4b93-87d7-71f9eef22106
+
 Select  h.* ,lh.status from inc_hdr h,lead_header lh  where h.source_reference=lh.lead_header_id   and h.sales_product_code='NCP'
 and lh.golden_opportunity_id is null and lh.status='QUALIFIED'
 
