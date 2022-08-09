@@ -1,3 +1,5 @@
+('USQ0174','USQ0175')
+
 Select  h.* ,lh.status from inc_hdr h,lead_header lh  where h.source_reference=lh.lead_header_id   and h.sales_product_code='NCP'
 and lh.golden_opportunity_id is null and lh.status='QUALIFIED'
 
