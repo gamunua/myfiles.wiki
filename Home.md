@@ -1,4 +1,12 @@
 ('USQ0174','USQ0175')
+QAQ00EJ - CP change not syncing
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/205698
+
+
+EGC93 - CP change not syncing
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_workitems/edit/205700
+
+
 select * from service_log_hdr sl where sl.source_reference = 51333 order by 1 desc
 
 cb4d3834-9125-49ef-bf86-7d2e769ab3af
