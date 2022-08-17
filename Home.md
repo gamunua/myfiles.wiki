@@ -1,3 +1,14 @@
+QAQ00EJ 
+
+Created  a BB Account 
+Converted  in to a NCP account.
+Terminated BB Incentive and not required to Sync with QLAS since BB account has Qrewards in QLAS.
+Tried to add CP to NCP Account.
+Add CP for NCP not working due to NCP didn't sync to QLAS since no QRewards Added in Galaxy. 
+
+
+
+
 hhskJwSrlPoomeygakoK3w==
 reception@petroserv-limited.com
 
