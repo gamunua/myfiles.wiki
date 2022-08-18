@@ -2,6 +2,13 @@ QAQ00EJ
 vsudhakar@virtusa.com
 khushbu.charan@itcinfotech.com
 
+Hi Khushbu
+
+Please take below SP from UAT and include in next promote.
+
+pkg_incentive_20.get_contact_details_pr
+
+
 Created  a BB Account 
 Converted  in to a NCP account.
 Terminated BB Incentive and not required to Sync with QLAS since BB account has Qrewards in QLAS.
