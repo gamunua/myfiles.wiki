@@ -1,3 +1,78 @@
+// QR.GALAXY.LeadManagement.Services.LeadSvc
+public string FFPProcessing(List<FfpInterfaceLog> ffpInterfaceLogs)
+{
+    string text = string.Empty;
+    string text2 = string.Empty;
+    QRLogger.LogInformation("START FFPProcessing()");
+    try
+    {
+        if (ffpInterfaceLogs != null && ffpInterfaceLogs.Count<FfpInterfaceLog>() > 0)
+        {
+            APIProxyHelper aPIProxyHelper = new APIProxyHelper();
+            List<FfpInterfaceLog> ffpLogs = new List<FfpInterfaceLog>();
+            List<FfpInterfaceLog> ncpffpLogs = new List<FfpInterfaceLog>();
+            ffpInterfaceLogs.ToList<FfpInterfaceLog>().ForEach(delegate(FfpInterfaceLog ffp_Log)
+            {
+                if (ffp_Log.ProductCode != "NCP")
+                {
+                    FfpInterfaceLog ffpInterfaceLog = new FfpInterfaceLog();
+                    if (ffp_Log.TryCopy(ffpInterfaceLog))
+                    {
+                        ffpLogs.Add(ffpInterfaceLog);
+                        return;
+                    }
+                }
+                else
+                {
+                    FfpInterfaceLog ffpInterfaceLog2 = new FfpInterfaceLog();
+                    if (ffp_Log.TryCopy(ffpInterfaceLog2))
+                    {
+                        ncpffpLogs.Add(ffpInterfaceLog2);
+                    }
+                }
+            }
+            );
+            try
+            {
+                if (ffpLogs != null && ffpLogs.Any<FfpInterfaceLog>())
+                {
+                    text2 = aPIProxyHelper.Get<SMEClient>().SME_FFPProcessing(ffpLogs);
+                }
+                else
+                {
+                    if (ncpffpLogs != null && ncpffpLogs.Any<FfpInterfaceLog>())
+                    {
+                        QRLogger.LogInformation("NCP FFPProcessing()" + ncpffpLogs.Count<FfpInterfaceLog>());
+                        text2 = aPIProxyHelper.Get<AccountManagementClient>().NCP_FFPProcessing(ncpffpLogs);
+                        QRLogger.LogInformation("NCP END FFPProcessing()");
+                    }
+                }
+                if (!string.IsNullOrEmpty(text2))
+                {
+                    text += text2;
+                }
+                QRLogger.LogInformation("END FFPProcessing()");
+            }
+            catch (Exception ex)
+            {
+                string text3 = "SME API Error :" + ex.ToString();
+                text += text3;
+                QRLogger.LogInformation(text3);
+                return text;
+            }
+        }
+    }
+    catch (Exception ex2)
+    {
+        QRLogger.LogInformation("ERROR FFPProcessing()");
+        QRLogger.LogInformation(ex2.Message);
+    }
+    return text;
+}
+
+
+
+
  smetestaug21@mailinator.com /Qatar@123
 sf responseMessage   [{"message":"Not allowed to update Birthdate as its a PII data","errorCode":"FIELD_CUSTOM_VALIDATION_EXCEPTION","fields":[]}] 
 gamunu11072022@gmail.com
