@@ -1,5 +1,7 @@
 GBC0A 
 
+UpdateAccountServiceRequest  
+
 // QR.GALAXY.LeadManagement.Services.LeadSvc
 public string FFPProcessing(List<FfpInterfaceLog> ffpInterfaceLogs)
 {
