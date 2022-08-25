@@ -1,5 +1,7 @@
 GBC0A 
 
+https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_git/AngularWeb/pullrequest/38047?_a=files
+
 [TESTJUVYSYNC 
 Zaq0003  
 [12:16 PM] Sri Prasanna Venkatesh Venugopal
