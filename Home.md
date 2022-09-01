@@ -1,3 +1,29 @@
+
+2022-08-31 09:03:24.6599 [98] Severity:INFO Deal Code:INC6U
+
+2022-08-31 09:03:24.6599 [98] Severity:INFO Inside Persistence
+
+2022-08-31 09:03:24.6599 [98] Severity:INFO Inside Persistence
+
+2022-08-31 09:03:25.1070 [98] Severity:DEBUG ExternalServiceCallBack FAILED :INC6U Request Object:QR.GALAXY.AccountManagement.DTO.QlasSyncObject
+
+2022-08-31 09:03:25.1070 [98] Severity:WARN ExternalServiceCallBack method error: Object reference not set to an instance of an object.
+
+2022-08-31 09:03:25.1160 [98] Severity:WARN Object reference not set to an instance of an object.
+
+2022-08-31 09:03:25.1160 [98] Severity:INFO Deal Code:AUCFK
+
+2022-08-31 09:03:25.1160 [98] Severity:INFO Inside Persistence
+
+2022-08-31 09:03:25.1430 [98] Severity:INFO Inside Persistence
+
+2022-08-31 09:03:25.5181 [98] Severity:DEBUG ExternalServiceCallBack FAILED :AUCFK Request Object:QR.GALAXY.AccountManagement.DTO.QlasSyncObject
+
+2022-08-31 09:03:25.5211 [98] Severity:WARN ExternalServiceCallBack method error: Object reference not set to an instance of an object.
+
+2022-08-31 09:03:25.5211 [98] Severity:WARN Object reference not set to an instance of an object.
+
+
 GBC0A 
 
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_git/AngularWeb/pullrequest/38047?_a=files
