@@ -1,4 +1,7 @@
 gamunupa2@gmail.com
+[2:23 PM] Juvy Geroche Aujero
+ceowife@testjuvysync.com
+
 
 QR.GALAXY.ServicesRef.ExternalServiceInterfaceSvc.dll
 Test Juvy Manage FFP Process
