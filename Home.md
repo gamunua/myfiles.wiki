@@ -1,3 +1,5 @@
+gamunupa2@gmail.com
+
 QR.GALAXY.ServicesRef.ExternalServiceInterfaceSvc.dll
 Test Juvy Manage FFP Process
 VERIFICATIONURL
