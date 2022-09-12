@@ -2,7 +2,8 @@ QR.GALAXY.ServicesRef.ExternalServiceInterfaceSvc.dll
 
 VERIFICATIONURL
 EnroleNCPCorporate
-
+[1:40 PM] Juvy Geroche Aujero
+[bebu@bel.qatarairways.sf](mailto:bebu@bel.qatarairways.sf)
 2022-08-31 09:03:24.6599 [98] Severity:INFO Deal Code:INC6U
 
 2022-08-31 09:03:24.6599 [98] Severity:INFO Inside Persistence
