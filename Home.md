@@ -3,6 +3,8 @@ http://dohqdglx08:9000/about
 galaxy
 rT&[{agd@57
 
+https://sonar.qatarairways.com.qa/projects/favorite
+
 https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_git/CorporatePortal/pullrequest/39305?path=%2FQR.GALAXY.SME%2FQR.GALAXY.SME.BC%2FLeadBC.cs&_a=overview
 
 
