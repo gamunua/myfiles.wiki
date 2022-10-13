@@ -1,3 +1,6 @@
+https://[azuredevops.qatarairways.com.qa](https://azuredevops.qatarairways.com.qa/devops/Digital%20Commercial/Galaxy_GlobalSales/_apps/hub/ms-devlabs.team-retrospectives.home)/devops/Digital%20Commercial/Galaxy_GlobalSales/_apps/hub/ms-devlabs.team-retrospectives.home
+
+
 [bagdogra@mailinator.com](mailto:bagdogra@mailinator.com)[Q](mailto:Qatar@123)
 
 0ec03489-224e-4c71-bece-06b4f65714b9
